@@ -1,0 +1,239 @@
+{
+  "source_root": "/home/zihancao/Projects/FGRF_texture_v7/experiments/v8_retrain_40000_20261108_cityquasi",
+  "files": {
+    "DEPLOYMENT_MANIFEST.json": {
+      "bytes": 4041,
+      "sha256": "0eb917f5e9b70c290cbf4bc57eae13bfdb819cbdc316af7e8a327524dac1df00"
+    },
+    "EXPECTED_PACKAGES.json": {
+      "bytes": 14934,
+      "sha256": "ea97f1aeb460ff05a07e0a41e63729b7441a46840277a1bdcfe9c2be1258d148"
+    },
+    "MODEL_SELECTION.json": {
+      "bytes": 3759,
+      "sha256": "8391016dc65f52e59d5c0fdc5cc544481c2c7d75a9aa28ee2a93c2cf4369a6c1"
+    },
+    "NEW_DATASET_PLAN.json": {
+      "bytes": 2656,
+      "sha256": "94b59127e8d7e2f19c338fefe910b556c71dc396b0bfbe785c5cc74fc564f0c7"
+    },
+    "NEW_SENSOR_CONTENT_REPORT.json": {
+      "bytes": 216791,
+      "sha256": "5c6c544b142ea70a5e33dda9fdbd542085b239eec47f1a916c46369ee872b538"
+    },
+    "USER_AUTHORIZATION.json": {
+      "bytes": 284,
+      "sha256": "f93c26f28de4532adf2c3d2a67f0d8944a174ee6bd44205cd806ce25d11f7637"
+    },
+    "calibration.json": {
+      "bytes": 3653,
+      "sha256": "58ee24e8f2833e5b223f57259a41cc6ae9d68666368cc9e565af4fe75b1388cd"
+    },
+    "calibration_profile.py": {
+      "bytes": 741,
+      "sha256": "69369bb8cf7f31bd1a0a3092359107ca6a2065c8fee48930208a9748ad726166"
+    },
+    "config.json": {
+      "bytes": 283214,
+      "sha256": "fd8f77c27aff90e2bce016c26229c611121a068f2daa085c8f71ba9b335ff1d7"
+    },
+    "correspondence.py": {
+      "bytes": 5384,
+      "sha256": "c78a0f8cc75affb14017a74422bd41e806d80c55d6a58e34c3eb0c2a6d9e6286"
+    },
+    "data.py": {
+      "bytes": 8636,
+      "sha256": "3779f6bebf688a024df738b8be3fca97d091787be66056a7c82bab07538b8e6a"
+    },
+    "disjoint_rawguide_v13.py": {
+      "bytes": 2022,
+      "sha256": "7ece1759dc355731d20a86b7f1f7aad18bbc1afc1473599b522fc10c99b75fed"
+    },
+    "evidence/PRIOR_FINAL_TRAINING_AUDIT.json": {
+      "bytes": 6595,
+      "sha256": "656e00554b644af0d7651f4217b4322bc77557a3564bb7af4722437172f507e4"
+    },
+    "evidence/PRIOR_FORMAL_DATA_INVENTORY.json": {
+      "bytes": 1512508,
+      "sha256": "191f411836a16e5867d06590eb0d871b2701bfa7a8a72e9eaf3a654d1bac3091"
+    },
+    "evidence/PRIOR_FORMAL_PRECHECK.json": {
+      "bytes": 5719,
+      "sha256": "f4408b0d5453c6ad57eca5d63d8df324c73528061da1c9b194c40d0b393048bc"
+    },
+    "evidence/PRIOR_FROZEN_IDENTITY.json": {
+      "bytes": 4726,
+      "sha256": "c5bc1823677976bb27ba8f1bfc96534b0d6aef326ee4bcf9ecbd07b9ded51c40"
+    },
+    "evidence/PRIOR_REAL_ROOT_BASELINE.json": {
+      "bytes": 4482,
+      "sha256": "199786ff069b5fdaba18948d3ee654dac2c64409c1fbd35a3dc6774a7466bccd"
+    },
+    "final_training_audit.py": {
+      "bytes": 5747,
+      "sha256": "ac20d74405cae42811c2bd49c8965c3786b89d5a33629be2b92115f266b9932d"
+    },
+    "golden_capture.py": {
+      "bytes": 1459,
+      "sha256": "8eb30a28003aa62566ba9ef48fcff70a4bae6fa7894a3600984cad1889447d9e"
+    },
+    "h5_scene.py": {
+      "bytes": 3651,
+      "sha256": "36786ac02337e51275d8c28af584d4dd10778170852a33fb27c1c0a51e4f27cf"
+    },
+    "inference.py": {
+      "bytes": 3750,
+      "sha256": "adba89559f648591ec8b6781502768fb92c983acb6c8161b3b43ea0aabe09248"
+    },
+    "model.py": {
+      "bytes": 9430,
+      "sha256": "d30943e35b73cc5f83c0f753db3cb00dca783747064266a7b12ff397423bd9b5"
+    },
+    "motion.py": {
+      "bytes": 1819,
+      "sha256": "90d11961db61c010c7c59df21847715f22f0a534e8c1d68a4007a29b4c900848"
+    },
+    "multiband_temporal_v14.py": {
+      "bytes": 1676,
+      "sha256": "791b77a3f35960208deb7a4db3be8a6787ee9d40c04cc7b5a527f2bf1c4c0799"
+    },
+    "multiscale.py": {
+      "bytes": 4609,
+      "sha256": "d58b9339a8885e05ae7a4981fc31b31fa903f7ca1c4bf1638e741a82f34c6f37"
+    },
+    "orchestrate_remote.py": {
+      "bytes": 4324,
+      "sha256": "499881b7642b03278f80cddd5f72373b6cd507a68dff96145fca705d759b0439"
+    },
+    "paired_synthetic_v11.py": {
+      "bytes": 3954,
+      "sha256": "0cfa8ceb0566c03cd323f4d0ab10317c526b6dac9f010caf01fc0fbd98deb65f"
+    },
+    "pipeline.py": {
+      "bytes": 2817,
+      "sha256": "54634753a3cb76e3b9e805ef1551aa95d936e16bfe70b1f5353a31eda301f593"
+    },
+    "precheck_v8.py": {
+      "bytes": 18392,
+      "sha256": "a1144b8d3cb7b3a6da0e6bd1ed5198455a3d67da3fc1b1ea037aed007357d9eb"
+    },
+    "preview_isp.py": {
+      "bytes": 6795,
+      "sha256": "184afd60f8e76b403967af565b48eda4c9a9d92d5a5c9b3ac3845d237142eff1"
+    },
+    "raw_target_v8.py": {
+      "bytes": 2028,
+      "sha256": "93f2ce72625340c59f0621fd510cffade16a27ff376c1c4803531e6d74a2c840"
+    },
+    "split_audit.py": {
+      "bytes": 1897,
+      "sha256": "a1c615e7b7edaab3c532189308ee334a5bb7e85a6f4fe29cf74789636bbaf742"
+    },
+    "splits.json": {
+      "bytes": 3122,
+      "sha256": "4b5c6d78e49e5a39fe143c8b416ef7445ec98634a46fbacfa325e64fd28c3756"
+    },
+    "temporal_consistency_v11.py": {
+      "bytes": 5817,
+      "sha256": "d8f2ea551978f6b5211646444c4be80dd333c5ab8463f9c8fc84f48a0113d123"
+    },
+    "temporal_data_v8.py": {
+      "bytes": 7179,
+      "sha256": "28337dc8348aa9652dba56d1979c7544043a0a99d7c56d5f161dd5400809482b"
+    },
+    "temporal_v8.py": {
+      "bytes": 4572,
+      "sha256": "d9199de199f79f0556213aa48348f32b7454524c6e9c8150eee843a219df8051"
+    },
+    "texture_data.py": {
+      "bytes": 8313,
+      "sha256": "7765e90cf1d60339883c669f13ad0bd279f999019b94618f332d7e67929a1f6f"
+    },
+    "texture_losses.py": {
+      "bytes": 5500,
+      "sha256": "584e2d3b8e26876e80213d3b68a9327fd7d2dd4a60523d9b66c27714a6a3279a"
+    },
+    "train_v8.py": {
+      "bytes": 12207,
+      "sha256": "01cabdc4bd9ae2a6428be5e5859212262952fc8b336cb8238400dd9101115f89"
+    },
+    "training_lib.py": {
+      "bytes": 9148,
+      "sha256": "c0ccb175e9a0c080d3b9d6e707d99267d86d00f35a7f9a1b7318874cf08c3309"
+    },
+    "reports/FROZEN_IDENTITY.json": {
+      "bytes": 4029,
+      "sha256": "70afce90eac99aa8430b5bdbfe1b46c78fb9d7535ad45e0fc84ecb1c7945d11a"
+    },
+    "reports/FINAL_TRAINING_AUDIT.json": {
+      "bytes": 7825,
+      "sha256": "e67eafbb7178fd51936c9d5ed4e4f96547df6e13a6258a4998bd7761f3d1b988"
+    },
+    "reports/DATA_INVENTORY.json": {
+      "bytes": 1965556,
+      "sha256": "e7098d48be224e655dad5450c3ca891e66ddd363a3e93307f5b102521f1c4873"
+    },
+    "reports/PRODUCTION_PRECHECK.json": {
+      "bytes": 4974,
+      "sha256": "b3230f1faaa1b0dae3ec5c2794e4dddc139f3160e6639fd8e69bab86403cf12d"
+    },
+    "reports/PRODUCTION_PRECHECK_ENGINEERING.json": {
+      "bytes": 38994,
+      "sha256": "0d2fc9cd6dc00d687b16a90ba809f85b8faddcebc06cccfa6f3281092f905e4c"
+    },
+    "reports/PACKAGE_SHA_VERIFICATION.json": {
+      "bytes": 79416,
+      "sha256": "55f2093d4d6caf1b3ffb1bcb3d84162a5027b4106ca3b8b65521b4e8bb247854"
+    },
+    "reports/SPLIT_AUDIT.json": {
+      "bytes": 1456,
+      "sha256": "37c30183b3e08515cfd21b3ce2b6374305521933ac1bb94f51fe0b7da532dc3f"
+    },
+    "runs/A/final.pt": {
+      "bytes": 19764791,
+      "sha256": "f114eb8199b32dd583a0637034ed26658339104528ba8548a8257dfee19db94e"
+    },
+    "runs/A/TRAINING_COMPLETE.json": {
+      "bytes": 23185,
+      "sha256": "0a02decfdd0f323b53e82747d9b5037e1153cfc6ca0d591340fa70d47aa49b0f"
+    },
+    "runs/A/validation.jsonl": {
+      "bytes": 3107,
+      "sha256": "37ea8d796bc0b411e15864908f9f987c5aed31cf44044fbb43d58ad9c65b9655"
+    },
+    "runs/A/manifest.json": {
+      "bytes": 5473,
+      "sha256": "92057569db530fa43b4bee57fe9b051ab2cfa704e0af8b9c95eff86c80c77928"
+    },
+    "runs/B/final.pt": {
+      "bytes": 19756343,
+      "sha256": "caa88b5fa98e65998ee22a415ace9724d448ed9ff4d72d316424363e16e9783d"
+    },
+    "runs/B/TRAINING_COMPLETE.json": {
+      "bytes": 13215,
+      "sha256": "81ffd49ce1febe7bd1d3874687494f3dfcd91cb472b8fbee0ea41abfbbec034a"
+    },
+    "runs/B/validation.jsonl": {
+      "bytes": 1410,
+      "sha256": "26f42e6bc017487b491eb1b681e96e2ee9e6307147e688cafdbfa965699cee5b"
+    },
+    "runs/B/manifest.json": {
+      "bytes": 5142,
+      "sha256": "cac4545a52b4a0168bebd5c56082ed4292be75ec2b041b0ad39e05cf8740ff06"
+    }
+  },
+  "environment": {
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.2.6",
+      "opencv-python": "4.10.0",
+      "h5py": "3.16.0",
+      "imageio-ffmpeg": "0.6.0"
+    },
+    "cuda": "12.8",
+    "cudnn": 91900
+  },
+  "source_frozen_SHA_verified": true,
+  "weight_SHA_verified": true
+}

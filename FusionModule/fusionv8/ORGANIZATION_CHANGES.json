@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-01",
+  "purpose": "Organize a local package for review and later repository publication",
+  "new_docs": [
+    "docs/inference.md",
+    "docs/training.md",
+    "docs/file_guide.md",
+    "weights/README.md",
+    "weights/SHA256SUMS.txt",
+    "weights/manifest.json"
+  ],
+  "relocated": {
+    "FILE_GUIDE_zh.md": "docs/file_guide.md",
+    "fusionv8.zip.sha256": "verification/original_package/fusionv8.zip.sha256"
+  },
+  "original_package_records": "verification/original_package/",
+  "removed": "Python bytecode caches only",
+  "protected_original_files": 95,
+  "model_config_checkpoint_bytes_preserved": true,
+  "github_uploaded": false,
+  "release_created": false
+}

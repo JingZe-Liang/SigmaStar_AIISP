@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "date": "2026-12-01",
+  "scope": "Local structure/documentation cleanup and package integrity checks",
+  "manifest_files_verified": 114,
+  "protected_original_files_verified": 95,
+  "weights": {
+    "A": {
+      "path": "weights/A/final.pt",
+      "sha256": "f114eb8199b32dd583a0637034ed26658339104528ba8548a8257dfee19db94e",
+      "bytes": 19764791,
+      "parameters": 4929100,
+      "successful_updates": 40000
+    },
+    "B": {
+      "path": "weights/B/final.pt",
+      "sha256": "caa88b5fa98e65998ee22a415ace9724d448ed9ff4d72d316424363e16e9783d",
+      "bytes": 19756343,
+      "parameters": 4929100,
+      "successful_updates": 40000
+    }
+  },
+  "all_python_sources_parse": true,
+  "new_document_links_resolve": true,
+  "CLI_commands_checked": [
+    [
+      "verify"
+    ],
+    [
+      "--help"
+    ],
+    [
+      "doctor",
+      "--help"
+    ],
+    [
+      "prepare",
+      "--help"
+    ],
+    [
+      "precheck",
+      "--help"
+    ],
+    [
+      "train",
+      "--help"
+    ],
+    [
+      "audit",
+      "--help"
+    ],
+    [
+      "infer",
+      "--help"
+    ]
+  ],
+  "weights_sha256sum_passed": true,
+  "no_bytecode_caches": true,
+  "training_executed": false,
+  "model_forward_executed": false,
+  "github_uploaded": false,
+  "prior_runtime_verification": "verification/original_package/PACKAGE_VERIFICATION.json"
+}

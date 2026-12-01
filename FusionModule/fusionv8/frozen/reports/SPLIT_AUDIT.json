@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "domains": {
+    "synthetic": {
+      "train": {
+        "segments": 16,
+        "packages": 32,
+        "sensors": {
+          "sc450ai": 16,
+          "sc465sl": 16
+        }
+      },
+      "validation": {
+        "segments": 2,
+        "packages": 4,
+        "sensors": {
+          "sc450ai": 2,
+          "sc465sl": 2
+        }
+      },
+      "test": {
+        "segments": 2,
+        "packages": 4,
+        "sensors": {
+          "sc450ai": 2,
+          "sc465sl": 2
+        }
+      }
+    },
+    "synthetic_motion": {
+      "train": {
+        "segments": 41,
+        "packages": 132,
+        "sensors": {
+          "sc450ai": 41,
+          "sc465sl": 41,
+          "mis20s1": 25,
+          "sc635hai": 25
+        }
+      },
+      "validation": {
+        "segments": 5,
+        "packages": 16,
+        "sensors": {
+          "sc450ai": 5,
+          "sc465sl": 5,
+          "mis20s1": 3,
+          "sc635hai": 3
+        }
+      },
+      "test": {
+        "segments": 5,
+        "packages": 16,
+        "sensors": {
+          "sc450ai": 5,
+          "sc465sl": 5,
+          "mis20s1": 3,
+          "sc635hai": 3
+        }
+      }
+    }
+  },
+  "source_video_statistical_independence_claimed": false,
+  "real_counts": {
+    "train": 14,
+    "validation": 1,
+    "test": 2
+  },
+  "whole_source_segments_and_all_sensor_versions_together": true,
+  "source_frame_indices_disjoint": true,
+  "quasi_static_is_not_strictly_static": true
+}

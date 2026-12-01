@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "identity": {
+    "files": {
+      "EXPECTED_PACKAGES.json": "ea97f1aeb460ff05a07e0a41e63729b7441a46840277a1bdcfe9c2be1258d148",
+      "MODEL_SELECTION.json": "7510f4b1d6a80c5ad5154a0a8b696a85db5cb8b1606647a74f4ada685acd87df",
+      "NEW_DATASET_PLAN.json": "87da542e21af2563cc2e7586d9f0151ffc79ff61125967f5e9fc54a484dd4976",
+      "NEW_SENSOR_CONTENT_REPORT.json": "79c997288bbd20a20305327ed23f664f875d060152ba7b6d26e819f63b2d96b3",
+      "calibration.json": "58ee24e8f2833e5b223f57259a41cc6ae9d68666368cc9e565af4fe75b1388cd",
+      "calibration_profile.py": "69369bb8cf7f31bd1a0a3092359107ca6a2065c8fee48930208a9748ad726166",
+      "config.json": "fa1840adb70aa58d475613fb2e73d34805d419abfb28f284a7dcb3bdf312ee89",
+      "correspondence.py": "c78a0f8cc75affb14017a74422bd41e806d80c55d6a58e34c3eb0c2a6d9e6286",
+      "data.py": "3779f6bebf688a024df738b8be3fca97d091787be66056a7c82bab07538b8e6a",
+      "disjoint_rawguide_v13.py": "7ece1759dc355731d20a86b7f1f7aad18bbc1afc1473599b522fc10c99b75fed",
+      "evidence/INVENTORY_PRECHECK_REPAIR.json": "aafa434b0400c90b057c01c8a996ab395ea95b40e2fb016b1b1a6970b47f1184",
+      "evidence/PRIOR_FINAL_TRAINING_AUDIT.json": "f21249b79bbdb2f9954759998c077ceeaa08e6e32cdb5d4a3e942f1c03262496",
+      "evidence/PRIOR_REAL_ROOT_BASELINE.json": "199786ff069b5fdaba18948d3ee654dac2c64409c1fbd35a3dc6774a7466bccd",
+      "evidence/PRIOR_TRAIN_DATA_INVENTORY.json": "3aaee6fd2d161e044ee1de9faf57b1fae8cc3d2b346af0a1a17397ac1d686a1d",
+      "evidence/USER_STOP_NEW_EXPERIMENTS_DIRECTIVE.json": "fa7a7c9e1614129266c0cfe348a917f68f98d4945c0707903c8299261145b42b",
+      "evidence/V14_B_REVIEW_DECISION.json": "6b77f75b3abe4a2c956bb1ee5e0366fb5fe719340c4804f1dff4be97be4e0e11",
+      "evidence/V15_FRESH_FINAL_REVIEW_DECISION.json": "9bb2a5a6144494a45333edb58ef69ff400c59a50b2e76b50ea46b440e19d9b6f",
+      "evidence/V16_COMPLETED_ARTIFACT_SHA_VERIFY.json": "736623f2fece0dc3ebfd50f501da8d04a7112bbe215c3f9c884f41242926cc61",
+      "evidence/V16_MAIN_REVIEW_ANALYSIS.json": "92a21210f9a46b9ec3c46ab909c1f9a7c56722a5ddc63427cc21de3b6b465635",
+      "evidence/V16_MAIN_REVIEW_DECISION.json": "c2e93169ec55663ae2bbe5add261c9d9302d2cd3ac4530be72b3dd660fcc96b9",
+      "evidence/V16_RESUME_EQUIVALENCE.json": "d620223f7d3ee9ff51c2ad4a4bb2c00153fd6a18f2f2e5d91714273fdc8c9851",
+      "evidence/V16_SAFETY_ANALYSIS.json": "8e6e058b6d6432f1d91a7c8804607c1d25fb735aba1ccdb6fe3e7dd57f5e7be3",
+      "evidence/V16_SAFETY_ARTIFACT_SHA_VERIFY.json": "6cacc5444111a0e2fe70543078006f672e4f2e96f7eec1b753fb0567eaf5d7b8",
+      "evidence/V16_TRAINING_MECHANICS_AUDIT.json": "04fc98bc44fa228e5fcf1bfbe2a9c1bebf9dea3fbde49126eb0bff4b8d3a3537",
+      "final_training_audit.py": "db7fb1b0568fce3ea6891c5e7768f89d0e74371d8851ee744a88a017b166d7ed",
+      "golden_capture.py": "8eb30a28003aa62566ba9ef48fcff70a4bae6fa7894a3600984cad1889447d9e",
+      "h5_scene.py": "36786ac02337e51275d8c28af584d4dd10778170852a33fb27c1c0a51e4f27cf",
+      "inference.py": "adba89559f648591ec8b6781502768fb92c983acb6c8161b3b43ea0aabe09248",
+      "model.py": "d30943e35b73cc5f83c0f753db3cb00dca783747064266a7b12ff397423bd9b5",
+      "motion.py": "90d11961db61c010c7c59df21847715f22f0a534e8c1d68a4007a29b4c900848",
+      "multiband_temporal_v14.py": "791b77a3f35960208deb7a4db3be8a6787ee9d40c04cc7b5a527f2bf1c4c0799",
+      "multiscale.py": "d58b9339a8885e05ae7a4981fc31b31fa903f7ca1c4bf1638e741a82f34c6f37",
+      "orchestrate_remote.py": "5be2e30f83b98677c1e57e6beb9ccc4c705e1966ec7d49b3c80ccc6d4c971798",
+      "paired_synthetic_v11.py": "0cfa8ceb0566c03cd323f4d0ab10317c526b6dac9f010caf01fc0fbd98deb65f",
+      "pipeline.py": "a18c0c2b6ca2cc5186dfe03c675724e26f5354cca12abc77dd8a8e294bfc670f",
+      "precheck_v8.py": "d594384a4abc545da62e83a643be769c7f84f2f5f99a7363206955f862072fb0",
+      "preview_isp.py": "184afd60f8e76b403967af565b48eda4c9a9d92d5a5c9b3ac3845d237142eff1",
+      "raw_target_v8.py": "93f2ce72625340c59f0621fd510cffade16a27ff376c1c4803531e6d74a2c840",
+      "splits.json": "009d2effc0bd83870e474168342c40b969205cdffb9bc2d118ab9dedffd681e4",
+      "temporal_consistency_v11.py": "d8f2ea551978f6b5211646444c4be80dd333c5ab8463f9c8fc84f48a0113d123",
+      "temporal_data_v8.py": "28337dc8348aa9652dba56d1979c7544043a0a99d7c56d5f161dd5400809482b",
+      "temporal_v8.py": "d9199de199f79f0556213aa48348f32b7454524c6e9c8150eee843a219df8051",
+      "texture_data.py": "f2f9e95c452610c90e35a6f3cd8c18f638e3fdec84e0a44e700b9fee1a56fff4",
+      "texture_losses.py": "584e2d3b8e26876e80213d3b68a9327fd7d2dd4a60523d9b66c27714a6a3279a",
+      "train_v8.py": "4badab3cd34f8987eb0bff436dd1f8e09e84fe872421cec787e220a752748143",
+      "training_lib.py": "4c8017ed13afd54b4df470666691459de3f03b75d6a335add1419978ad2ba070"
+    },
+    "selection_sha256": "7510f4b1d6a80c5ad5154a0a8b696a85db5cb8b1606647a74f4ada685acd87df"
+  },
+  "initial_sha256": "845cfb3d42654cf5b737f50a1badc866318f01eff415889bec32c231b071641e",
+  "hdf5_count": 204,
+  "static_h5_count": 80,
+  "motion_h5_count": 124,
+  "added_hdf5_count": 62,
+  "real_root_unchanged": true,
+  "engineering_precheck_passed": true,
+  "checks": {
+    "data_inventory": {
+      "path": "/home/zihancao/Projects/FGRF_texture_v7/experiments/v8_production_4sensor_20261106_inventoryfix/reports/DATA_INVENTORY.json",
+      "sha256": "191f411836a16e5867d06590eb0d871b2701bfa7a8a72e9eaf3a654d1bac3091"
+    },
+    "engineering": {
+      "path": "/home/zihancao/Projects/FGRF_texture_v7/experiments/v8_production_4sensor_20261106_inventoryfix/reports/PRODUCTION_PRECHECK_ENGINEERING.json",
+      "sha256": "0397ebe44d475961ae6d04bd66431d6a06e0cdf5b2f3a28ceb4156d32ede9a83"
+    }
+  },
+  "smoke_weights_used_for_production": false,
+  "time": 1793995640.8985357
+}

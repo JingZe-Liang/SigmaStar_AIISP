@@ -1,0 +1,96 @@
+{
+  "experiment": "v8_retrain_40000_20261108_cityquasi",
+  "prior_root": "/home/zihancao/Projects/FGRF_texture_v7/experiments/v8_production_4sensor_20261106_inventoryfix",
+  "authorization": {
+    "time": "2026-11-08T11:20:30.478447+08:00",
+    "authorization": "Use CityAlley 40 packages as quasi-static; global slow motion accepted",
+    "source": "direct user reply in this conversation",
+    "strictly_static_claimed": false,
+    "A_updates": 40000,
+    "B_updates": 40000
+  },
+  "classification": "40 user-authorized CityAlley quasi-static + 164 motion HDF5",
+  "hdf5_count": 204,
+  "quasi_static_h5_count": 40,
+  "motion_h5_count": 164,
+  "split_counts": {
+    "synthetic": {
+      "train": {
+        "segments": 16,
+        "packages": 32,
+        "sensors": {
+          "sc450ai": 16,
+          "sc465sl": 16
+        }
+      },
+      "validation": {
+        "segments": 2,
+        "packages": 4,
+        "sensors": {
+          "sc450ai": 2,
+          "sc465sl": 2
+        }
+      },
+      "test": {
+        "segments": 2,
+        "packages": 4,
+        "sensors": {
+          "sc450ai": 2,
+          "sc465sl": 2
+        }
+      }
+    },
+    "synthetic_motion": {
+      "train": {
+        "segments": 41,
+        "packages": 132,
+        "sensors": {
+          "sc450ai": 41,
+          "sc465sl": 41,
+          "mis20s1": 25,
+          "sc635hai": 25
+        }
+      },
+      "validation": {
+        "segments": 5,
+        "packages": 16,
+        "sensors": {
+          "sc450ai": 5,
+          "sc465sl": 5,
+          "mis20s1": 3,
+          "sc635hai": 3
+        }
+      },
+      "test": {
+        "segments": 5,
+        "packages": 16,
+        "sensors": {
+          "sc450ai": 5,
+          "sc465sl": 5,
+          "mis20s1": 3,
+          "sc635hai": 3
+        }
+      }
+    }
+  },
+  "real_split_counts": {
+    "train": 14,
+    "validation": 1,
+    "test": 2
+  },
+  "warmup_included": true,
+  "successful_updates_per_route": 40000,
+  "A_domain_updates": {
+    "synthetic_static": 8000,
+    "synthetic_motion": 8000,
+    "real": 24000
+  },
+  "splits_sha256": "4b5c6d78e49e5a39fe143c8b416ef7445ec98634a46fbacfa325e64fd28c3756",
+  "all_source_frames_disjoint_between_splits": true,
+  "physical_source_videos_independent_between_splits": false,
+  "raw_metadata_legacy_roles_preserved": true,
+  "old_weights_used_to_initialize": false,
+  "previous_results_policy": "Keep recoverable historical root; switch current formal-result pointer only after new audit passes.",
+  "new_research_experiments": false,
+  "architecture_loss_precision_unchanged": true
+}

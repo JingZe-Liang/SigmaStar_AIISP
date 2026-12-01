@@ -1,0 +1,136 @@
+{
+  "version": 2,
+  "domain": "12-bit code values before black subtraction",
+  "black_level": 256,
+  "white_level": 4095,
+  "sensor_black_levels": {
+    "mis20s1": {
+      "orginal": 252.0,
+      "2DNR": 300.0,
+      "3DNR": 300.0
+    },
+    "sc450ai": {
+      "orginal": 258.0,
+      "2DNR": 300.0,
+      "3DNR": 300.0
+    },
+    "sc465sl": {
+      "orginal": 252.0,
+      "2DNR": 300.0,
+      "3DNR": 300.0
+    },
+    "sc635hai": {
+      "orginal": 257.5,
+      "2DNR": 300.0,
+      "3DNR": 300.0
+    }
+  },
+  "scenes": {
+    "mis20s1/1000x/scene1": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "mis20s1/1000x/scene2": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "mis20s1/10x/scene1": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "mis20s1/128x/scene1": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "mis20s1/128x/scene2": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "mis20s1/1500x/scene1": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "mis20s1/313x/scene1": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "mis20s1/512x/scene1": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "mis20s1/632x/scene1": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "mis20s1/645x/scene1": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "mis20s1/64x/scene1": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "sc450ai/1435x/scene1": {
+      "orginal_shift": 0,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "sc450ai/804x/scene1": {
+      "orginal_shift": 0,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "sc465sl/2000x/scene1": {
+      "orginal_shift": 0,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "sc465sl/256x/scene1": {
+      "orginal_shift": 0,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "sc635hai/131x/scene1": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    },
+    "sc635hai/16x/scene1": {
+      "orginal_shift": 4,
+      "2DNR_shift": 0,
+      "3DNR_shift": 0
+    }
+  },
+  "profile": "sensor_original_black_denoised_300_v1",
+  "assumption": "Original streams use documented sensor levels; every 2DNR and 3DNR stream uses black level 300, as explicitly requested.",
+  "evidence": {
+    "mis20s1": {
+      "file": "F:\\project\\session_2\\given_dataset\\mis20s1_2D&3D\\readme.txt",
+      "basis": "Approximate original source OB 252; the same readme also estimates denoised output OB about 300."
+    },
+    "sc450ai": {
+      "file": "F:\\project\\session_2\\given_dataset\\fist_company\\sc450ai\\readMe.txt",
+      "basis": "Readme reference 258 in the 4095 domain; 1435x filename also records 4128 / 16 = 258."
+    },
+    "sc465sl": {
+      "file": "F:\\project\\session_2\\given_dataset\\fist_company\\sc465sl\\low_12_bits.txt",
+      "basis": "Readme black level 252 (4095)."
+    },
+    "sc635hai": {
+      "file": "F:\\project\\session_2\\given_dataset\\fist_company\\sc635hai\\readMe.txt",
+      "basis": "Readme reference 257.5 (4095), adjacent to 131x entry; transferred to 16x under sensor-wide constant assumption."
+    }
+  },
+  "denoised_black_basis": "User instruction: set 2DNR and 3DNR black level to 300 for all sensors."
+}

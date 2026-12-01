@@ -1,0 +1,44 @@
+{
+  "time": "2026-11-04T18:28:31.773410+08:00",
+  "status": "existing_selected_v8_user_authorized_40000_retraining",
+  "model_class": "FGRFv8",
+  "selected_development": "v16_shared_prefix_v8_joint",
+  "temporal_variant": "v8_sensor",
+  "formal_training_authorized": true,
+  "new_research_experiments_allowed": false,
+  "independent_statistical_validation": false,
+  "scientific_supervision_independence_certified": false,
+  "rationale": [
+    "Both fresh-route shared-prefix matched comparisons improve original128 flat and HF above2%, fullframe and four-window temporal measures; dense/grid flat/HF temporal CIs support improvement.",
+    "v16 frozen policy loses flat quality and temporal stability in B and misses A HF threshold; it is not selected.",
+    "v15 independent fresh A recipe regressed, and earlier warmstarted variants have unmatched initialization or unresolved temporal controls; their larger percentages cannot rank absolute fresh performance.",
+    "Select existing sensor-calibrated signed low-RAW corrector and joint final refinement; no new architecture, weight, mask or loss tuning.",
+    "Latest direct user instruction closes research and authorizes selecting best available evidence, while remaining scientific assumptions are disclosed rather than falsely marked solved."
+  ],
+  "limitations": [
+    "Repeated development validation/five shared sources/overlapping windows are model-selection evidence, not an independent test.",
+    "A original128 HF improvement2.09610% is close to2%; expanded dense HF1.97267% and grid HF1.79155% do not each meet2%.",
+    "Natural future proxy gains and static previews do not prove unbiased denoising, absent FPN, or universally absent flicker.",
+    "Target ADC and input-conditioned guide selection, natural long-range dependence and FPN remain unresolved.",
+    "CUDA matcher warmup has nondeterministic backward; strict bitwise warmup trajectory recovery is not promised.",
+    "Formal40000 convergence and final quality are not yet measured; necessary implementation checks do not prove efficacy.",
+    "CityAlley is quasi-static, not strictly static; accepted by direct user authorization.",
+    "Synthetic holdouts are whole temporal segments from shared source videos, not independent source-video tests.",
+    "MIS20S1 and SC635HAI source/operator proxy and 3DNR VDF limitations remain unchanged."
+  ],
+  "evidence_sha256": {
+    "V16_MAIN_REVIEW_ANALYSIS.json": "92a21210f9a46b9ec3c46ab909c1f9a7c56722a5ddc63427cc21de3b6b465635",
+    "V16_MAIN_REVIEW_DECISION.json": "c2e93169ec55663ae2bbe5add261c9d9302d2cd3ac4530be72b3dd660fcc96b9",
+    "V16_TRAINING_MECHANICS_AUDIT.json": "04fc98bc44fa228e5fcf1bfbe2a9c1bebf9dea3fbde49126eb0bff4b8d3a3537",
+    "V16_COMPLETED_ARTIFACT_SHA_VERIFY.json": "736623f2fece0dc3ebfd50f501da8d04a7112bbe215c3f9c884f41242926cc61",
+    "V16_SAFETY_ANALYSIS.json": "8e6e058b6d6432f1d91a7c8804607c1d25fb735aba1ccdb6fe3e7dd57f5e7be3",
+    "V16_SAFETY_ARTIFACT_SHA_VERIFY.json": "6cacc5444111a0e2fe70543078006f672e4f2e96f7eec1b753fb0567eaf5d7b8",
+    "V16_RESUME_EQUIVALENCE.json": "d620223f7d3ee9ff51c2ad4a4bb2c00153fd6a18f2f2e5d91714273fdc8c9851",
+    "V15_FRESH_FINAL_REVIEW_DECISION.json": "9bb2a5a6144494a45333edb58ef69ff400c59a50b2e76b50ea46b440e19d9b6f",
+    "V14_B_REVIEW_DECISION.json": "6b77f75b3abe4a2c956bb1ee5e0366fb5fe719340c4804f1dff4be97be4e0e11",
+    "USER_STOP_NEW_EXPERIMENTS_DIRECTIVE.json": "fa7a7c9e1614129266c0cfe348a917f68f98d4945c0707903c8299261145b42b"
+  },
+  "successful_updates_per_route": 40000,
+  "current_training_authorization": "USER_AUTHORIZATION.json",
+  "prior_selection_source": "/home/zihancao/Projects/FGRF_texture_v7/experiments/v8_production_4sensor_20261106_inventoryfix"
+}

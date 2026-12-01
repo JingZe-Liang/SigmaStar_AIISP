@@ -1,0 +1,992 @@
+{
+  "checks": {
+    "sampler": {
+      "all_132_motion_train_packages_covered": true,
+      "samples_per_1000": {
+        "sc465sl": 250,
+        "sc450ai": 250,
+        "mis20s1": 250,
+        "sc635hai": 250
+      },
+      "B_domains": [
+        "real"
+      ]
+    },
+    "actual_train_validation_reader": {
+      "real/train": {
+        "scene_count": 14,
+        "names": [
+          "mis20s1/1000x/scene1",
+          "mis20s1/10x/scene1",
+          "mis20s1/128x/scene1",
+          "mis20s1/128x/scene2",
+          "mis20s1/1500x/scene1",
+          "mis20s1/313x/scene1",
+          "mis20s1/512x/scene1",
+          "mis20s1/632x/scene1",
+          "mis20s1/64x/scene1",
+          "sc450ai/1435x/scene1",
+          "sc465sl/2000x/scene1",
+          "sc465sl/256x/scene1",
+          "sc635hai/131x/scene1",
+          "sc635hai/16x/scene1"
+        ]
+      },
+      "real/validation": {
+        "scene_count": 1,
+        "names": [
+          "mis20s1/1000x/scene2"
+        ]
+      },
+      "synthetic_static/train": {
+        "scene_count": 32,
+        "names": [
+          "sc450ai/CityAlley_001_030",
+          "sc450ai/CityAlley_031_060",
+          "sc450ai/CityAlley_061_090",
+          "sc450ai/CityAlley_091_120",
+          "sc450ai/CityAlley_121_150",
+          "sc450ai/CityAlley_151_180",
+          "sc450ai/CityAlley_181_210",
+          "sc450ai/CityAlley_211_240",
+          "sc450ai/CityAlley_241_270",
+          "sc450ai/CityAlley_271_300",
+          "sc450ai/CityAlley_301_330",
+          "sc450ai/CityAlley_331_360",
+          "sc450ai/CityAlley_361_390",
+          "sc450ai/CityAlley_391_420",
+          "sc450ai/CityAlley_421_450",
+          "sc450ai/CityAlley_451_480",
+          "sc465sl/CityAlley_001_030",
+          "sc465sl/CityAlley_031_060",
+          "sc465sl/CityAlley_061_090",
+          "sc465sl/CityAlley_091_120",
+          "sc465sl/CityAlley_121_150",
+          "sc465sl/CityAlley_151_180",
+          "sc465sl/CityAlley_181_210",
+          "sc465sl/CityAlley_211_240",
+          "sc465sl/CityAlley_241_270",
+          "sc465sl/CityAlley_271_300",
+          "sc465sl/CityAlley_301_330",
+          "sc465sl/CityAlley_331_360",
+          "sc465sl/CityAlley_361_390",
+          "sc465sl/CityAlley_391_420",
+          "sc465sl/CityAlley_421_450",
+          "sc465sl/CityAlley_451_480"
+        ]
+      },
+      "synthetic_static/validation": {
+        "scene_count": 4,
+        "names": [
+          "sc450ai/CityAlley_481_510",
+          "sc450ai/CityAlley_511_540",
+          "sc465sl/CityAlley_481_510",
+          "sc465sl/CityAlley_511_540"
+        ]
+      },
+      "synthetic_motion/train": {
+        "scene_count": 132,
+        "names": [
+          "mis20s1/HoneyBee_001_030",
+          "mis20s1/HoneyBee_031_060",
+          "mis20s1/HoneyBee_061_090",
+          "mis20s1/HoneyBee_091_120",
+          "mis20s1/HoneyBee_121_150",
+          "mis20s1/HoneyBee_151_180",
+          "mis20s1/HoneyBee_181_210",
+          "mis20s1/HoneyBee_211_240",
+          "mis20s1/HoneyBee_241_270",
+          "mis20s1/HoneyBee_271_300",
+          "mis20s1/HoneyBee_301_330",
+          "mis20s1/HoneyBee_331_360",
+          "mis20s1/HoneyBee_361_390",
+          "mis20s1/HoneyBee_391_420",
+          "mis20s1/HoneyBee_421_450",
+          "mis20s1/HoneyBee_451_480",
+          "mis20s1/RaceNight_001_030",
+          "mis20s1/RaceNight_031_060",
+          "mis20s1/RaceNight_061_090",
+          "mis20s1/RaceNight_091_120",
+          "mis20s1/RaceNight_121_150",
+          "mis20s1/RaceNight_151_180",
+          "mis20s1/RaceNight_445_519",
+          "mis20s1/RaceNight_552_594",
+          "mis20s1/Twilight_440_482",
+          "sc450ai/HoneyBee_001_030",
+          "sc450ai/HoneyBee_031_060",
+          "sc450ai/HoneyBee_061_090",
+          "sc450ai/HoneyBee_091_120",
+          "sc450ai/HoneyBee_121_150",
+          "sc450ai/HoneyBee_151_180",
+          "sc450ai/HoneyBee_181_210",
+          "sc450ai/HoneyBee_211_240",
+          "sc450ai/HoneyBee_241_270",
+          "sc450ai/HoneyBee_271_300",
+          "sc450ai/HoneyBee_301_330",
+          "sc450ai/HoneyBee_331_360",
+          "sc450ai/HoneyBee_361_390",
+          "sc450ai/HoneyBee_391_420",
+          "sc450ai/HoneyBee_421_450",
+          "sc450ai/HoneyBee_451_480",
+          "sc450ai/RaceNight_001_030",
+          "sc450ai/RaceNight_031_060",
+          "sc450ai/RaceNight_061_090",
+          "sc450ai/RaceNight_091_120",
+          "sc450ai/RaceNight_121_150",
+          "sc450ai/RaceNight_151_180",
+          "sc450ai/RaceNight_445_519",
+          "sc450ai/RaceNight_520_549",
+          "sc450ai/RaceNight_552_594",
+          "sc450ai/Twilight_001_030",
+          "sc450ai/Twilight_031_060",
+          "sc450ai/Twilight_061_090",
+          "sc450ai/Twilight_091_120",
+          "sc450ai/Twilight_121_150",
+          "sc450ai/Twilight_151_180",
+          "sc450ai/Twilight_181_210",
+          "sc450ai/Twilight_211_240",
+          "sc450ai/Twilight_241_270",
+          "sc450ai/Twilight_271_300",
+          "sc450ai/Twilight_301_330",
+          "sc450ai/Twilight_331_360",
+          "sc450ai/Twilight_361_390",
+          "sc450ai/Twilight_391_420",
+          "sc450ai/Twilight_421_439",
+          "sc450ai/Twilight_440_482",
+          "sc465sl/HoneyBee_001_030",
+          "sc465sl/HoneyBee_031_060",
+          "sc465sl/HoneyBee_061_090",
+          "sc465sl/HoneyBee_091_120",
+          "sc465sl/HoneyBee_121_150",
+          "sc465sl/HoneyBee_151_180",
+          "sc465sl/HoneyBee_181_210",
+          "sc465sl/HoneyBee_211_240",
+          "sc465sl/HoneyBee_241_270",
+          "sc465sl/HoneyBee_271_300",
+          "sc465sl/HoneyBee_301_330",
+          "sc465sl/HoneyBee_331_360",
+          "sc465sl/HoneyBee_361_390",
+          "sc465sl/HoneyBee_391_420",
+          "sc465sl/HoneyBee_421_450",
+          "sc465sl/HoneyBee_451_480",
+          "sc465sl/RaceNight_001_030",
+          "sc465sl/RaceNight_031_060",
+          "sc465sl/RaceNight_061_090",
+          "sc465sl/RaceNight_091_120",
+          "sc465sl/RaceNight_121_150",
+          "sc465sl/RaceNight_151_180",
+          "sc465sl/RaceNight_445_519",
+          "sc465sl/RaceNight_520_549",
+          "sc465sl/RaceNight_552_594",
+          "sc465sl/Twilight_001_030",
+          "sc465sl/Twilight_031_060",
+          "sc465sl/Twilight_061_090",
+          "sc465sl/Twilight_091_120",
+          "sc465sl/Twilight_121_150",
+          "sc465sl/Twilight_151_180",
+          "sc465sl/Twilight_181_210",
+          "sc465sl/Twilight_211_240",
+          "sc465sl/Twilight_241_270",
+          "sc465sl/Twilight_271_300",
+          "sc465sl/Twilight_301_330",
+          "sc465sl/Twilight_331_360",
+          "sc465sl/Twilight_361_390",
+          "sc465sl/Twilight_391_420",
+          "sc465sl/Twilight_421_439",
+          "sc465sl/Twilight_440_482",
+          "sc635hai/HoneyBee_001_030",
+          "sc635hai/HoneyBee_031_060",
+          "sc635hai/HoneyBee_061_090",
+          "sc635hai/HoneyBee_091_120",
+          "sc635hai/HoneyBee_121_150",
+          "sc635hai/HoneyBee_151_180",
+          "sc635hai/HoneyBee_181_210",
+          "sc635hai/HoneyBee_211_240",
+          "sc635hai/HoneyBee_241_270",
+          "sc635hai/HoneyBee_271_300",
+          "sc635hai/HoneyBee_301_330",
+          "sc635hai/HoneyBee_331_360",
+          "sc635hai/HoneyBee_361_390",
+          "sc635hai/HoneyBee_391_420",
+          "sc635hai/HoneyBee_421_450",
+          "sc635hai/HoneyBee_451_480",
+          "sc635hai/RaceNight_001_030",
+          "sc635hai/RaceNight_031_060",
+          "sc635hai/RaceNight_061_090",
+          "sc635hai/RaceNight_091_120",
+          "sc635hai/RaceNight_121_150",
+          "sc635hai/RaceNight_151_180",
+          "sc635hai/RaceNight_445_519",
+          "sc635hai/RaceNight_552_594",
+          "sc635hai/Twilight_440_482"
+        ]
+      },
+      "synthetic_motion/validation": {
+        "scene_count": 16,
+        "names": [
+          "mis20s1/HoneyBee_481_510",
+          "mis20s1/HoneyBee_511_540",
+          "mis20s1/RaceNight_181_210",
+          "sc450ai/HoneyBee_481_510",
+          "sc450ai/HoneyBee_511_540",
+          "sc450ai/RaceNight_181_210",
+          "sc450ai/Twilight_483_512",
+          "sc450ai/Twilight_513_542",
+          "sc465sl/HoneyBee_481_510",
+          "sc465sl/HoneyBee_511_540",
+          "sc465sl/RaceNight_181_210",
+          "sc465sl/Twilight_483_512",
+          "sc465sl/Twilight_513_542",
+          "sc635hai/HoneyBee_481_510",
+          "sc635hai/HoneyBee_511_540",
+          "sc635hai/RaceNight_181_210"
+        ]
+      }
+    },
+    "new_sensor_actual_reader_normalization": [
+      {
+        "item": 2,
+        "scene": "mis20s1/HoneyBee_001_030",
+        "sensor_id": 0,
+        "rho": [
+          0.004893592558801174,
+          0.00761745311319828,
+          0.007485852111130953,
+          0.0031191117595881224
+        ],
+        "center": 7,
+        "crop": [
+          76,
+          6,
+          304
+        ],
+        "black": 252.0
+      },
+      {
+        "item": 3,
+        "scene": "sc635hai/HoneyBee_001_030",
+        "sensor_id": 3,
+        "rho": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "center": 4,
+        "crop": [
+          343,
+          196,
+          304
+        ],
+        "black": 257.5
+      },
+      {
+        "item": 66,
+        "scene": "mis20s1/RaceNight_001_030",
+        "sensor_id": 0,
+        "rho": [
+          0.004893592558801174,
+          0.00761745311319828,
+          0.007485852111130953,
+          0.0031191117595881224
+        ],
+        "center": 9,
+        "crop": [
+          89,
+          263,
+          304
+        ],
+        "black": 252.0
+      },
+      {
+        "item": 67,
+        "scene": "sc635hai/RaceNight_001_030",
+        "sensor_id": 3,
+        "rho": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "center": 14,
+        "crop": [
+          436,
+          1175,
+          304
+        ],
+        "black": 257.5
+      }
+    ],
+    "new_sensor_AMP_optimization": [
+      {
+        "scene": "mis20s1/HoneyBee_001_030",
+        "active": [
+          "detail_net",
+          "reconstruction"
+        ],
+        "event": {
+          "loss": 0.3747904896736145,
+          "stats": {
+            "reconstruction": 0.20160868763923645,
+            "highpass": 0.06953321397304535,
+            "lowpass": 0.09806426614522934,
+            "mse": 1.433460101907258e-05,
+            "coverage": 0.7580490112304688,
+            "static_fraction": 0.7580490112304688,
+            "alpha_mean": 0.3695863336324692,
+            "residual_abs_dn": 1.2846691374579677,
+            "psnr_static": 48.43664490305062,
+            "temporal_consistency": 2.748763290583156e-05,
+            "temporal_hf_consistency": 0.002158539369702339,
+            "temporal_pair_coverage": 0.513397216796875,
+            "paired_training": true,
+            "temporal_weight": 256.0,
+            "temporal_hf_weight": 8.0
+          },
+          "gradients": {
+            "matcher": 0.0,
+            "reconstruction": 0.054531026631593704,
+            "detail_net": 0.02063094638288021,
+            "temporal_corrector": 0.0
+          },
+          "retries": 0,
+          "scale": 512.0
+        },
+        "precision": {
+          "matcher": {
+            "calls": 192,
+            "dtype": "torch.float32",
+            "autocast_enabled": false
+          },
+          "encode": {
+            "calls": 60,
+            "dtype": "torch.float32",
+            "autocast_enabled": false
+          },
+          "fusion": {
+            "calls": 4,
+            "dtype": "torch.float16",
+            "autocast_enabled": true
+          },
+          "detail": {
+            "calls": 44,
+            "dtype": "torch.float16",
+            "autocast_enabled": true
+          },
+          "corrector": {
+            "calls": 4,
+            "dtype": "torch.float16",
+            "autocast_enabled": true
+          }
+        }
+      },
+      {
+        "scene": "sc635hai/HoneyBee_001_030",
+        "active": [
+          "detail_net",
+          "reconstruction"
+        ],
+        "event": {
+          "loss": 0.46166759729385376,
+          "stats": {
+            "reconstruction": 0.26337291300296783,
+            "highpass": 0.06701517850160599,
+            "lowpass": 0.17526308447122574,
+            "mse": 1.8726105736277532e-05,
+            "coverage": 0.5623550415039062,
+            "static_fraction": 0.5623550415039062,
+            "alpha_mean": 0.26759475469589233,
+            "residual_abs_dn": 0.9466770270955749,
+            "psnr_static": 47.2756536177306,
+            "temporal_consistency": 7.557676144642755e-05,
+            "temporal_hf_consistency": 0.0034234528429806232,
+            "temporal_pair_coverage": 0.1770782470703125,
+            "paired_training": true,
+            "temporal_weight": 256.0,
+            "temporal_hf_weight": 8.0
+          },
+          "gradients": {
+            "matcher": 0.0,
+            "reconstruction": 0.1117585226893425,
+            "detail_net": 0.02668958157300949,
+            "temporal_corrector": 0.0
+          },
+          "retries": 0,
+          "scale": 512.0
+        },
+        "precision": {
+          "matcher": {
+            "calls": 192,
+            "dtype": "torch.float32",
+            "autocast_enabled": false
+          },
+          "encode": {
+            "calls": 60,
+            "dtype": "torch.float32",
+            "autocast_enabled": false
+          },
+          "fusion": {
+            "calls": 4,
+            "dtype": "torch.float16",
+            "autocast_enabled": true
+          },
+          "detail": {
+            "calls": 44,
+            "dtype": "torch.float16",
+            "autocast_enabled": true
+          },
+          "corrector": {
+            "calls": 4,
+            "dtype": "torch.float16",
+            "autocast_enabled": true
+          }
+        }
+      },
+      {
+        "scene": "mis20s1/RaceNight_001_030",
+        "active": [
+          "detail_net",
+          "reconstruction"
+        ],
+        "event": {
+          "loss": 0.1872168928384781,
+          "stats": {
+            "reconstruction": 0.11145111545920372,
+            "highpass": 0.025082134641706944,
+            "lowpass": 0.07747629284858704,
+            "mse": 7.924298188299872e-06,
+            "coverage": 0.6165924072265625,
+            "static_fraction": 0.6165924072265625,
+            "alpha_mean": 0.2998730391263962,
+            "residual_abs_dn": 0.6698803927793051,
+            "psnr_static": 51.01039455099241,
+            "temporal_consistency": 3.9683585782768205e-05,
+            "temporal_hf_consistency": 0.0009617090108804405,
+            "temporal_pair_coverage": 0.4058990478515625,
+            "paired_training": true,
+            "temporal_weight": 256.0,
+            "temporal_hf_weight": 8.0
+          },
+          "gradients": {
+            "matcher": 0.0,
+            "reconstruction": 0.03575880080461502,
+            "detail_net": 0.010780112817883492,
+            "temporal_corrector": 0.0
+          },
+          "retries": 0,
+          "scale": 512.0
+        },
+        "precision": {
+          "matcher": {
+            "calls": 192,
+            "dtype": "torch.float32",
+            "autocast_enabled": false
+          },
+          "encode": {
+            "calls": 60,
+            "dtype": "torch.float32",
+            "autocast_enabled": false
+          },
+          "fusion": {
+            "calls": 4,
+            "dtype": "torch.float16",
+            "autocast_enabled": true
+          },
+          "detail": {
+            "calls": 44,
+            "dtype": "torch.float16",
+            "autocast_enabled": true
+          },
+          "corrector": {
+            "calls": 4,
+            "dtype": "torch.float16",
+            "autocast_enabled": true
+          }
+        }
+      },
+      {
+        "scene": "sc635hai/RaceNight_001_030",
+        "active": [
+          "detail_net",
+          "reconstruction"
+        ],
+        "event": {
+          "loss": 0.763493537902832,
+          "stats": {
+            "reconstruction": 0.5999965965747833,
+            "highpass": 0.04274016059935093,
+            "lowpass": 0.5454517900943756,
+            "mse": 4.266042378731072e-05,
+            "coverage": 0.21379852294921875,
+            "static_fraction": 0.21379852294921875,
+            "alpha_mean": 0.10232162103056908,
+            "residual_abs_dn": 0.32444967786432244,
+            "psnr_static": 43.69976043034585,
+            "temporal_consistency": 3.692732207127847e-05,
+            "temporal_hf_consistency": 0.0017521539703011513,
+            "temporal_pair_coverage": 0.0795135498046875,
+            "paired_training": true,
+            "temporal_weight": 256.0,
+            "temporal_hf_weight": 8.0
+          },
+          "gradients": {
+            "matcher": 0.0,
+            "reconstruction": 0.08893676102161407,
+            "detail_net": 0.018491795286536217,
+            "temporal_corrector": 0.0
+          },
+          "retries": 0,
+          "scale": 512.0
+        },
+        "precision": {
+          "matcher": {
+            "calls": 192,
+            "dtype": "torch.float32",
+            "autocast_enabled": false
+          },
+          "encode": {
+            "calls": 60,
+            "dtype": "torch.float32",
+            "autocast_enabled": false
+          },
+          "fusion": {
+            "calls": 4,
+            "dtype": "torch.float16",
+            "autocast_enabled": true
+          },
+          "detail": {
+            "calls": 44,
+            "dtype": "torch.float16",
+            "autocast_enabled": true
+          },
+          "corrector": {
+            "calls": 4,
+            "dtype": "torch.float16",
+            "autocast_enabled": true
+          }
+        }
+      }
+    ],
+    "trained_previous_current_all_outputs_FP32_AMP_exact": true,
+    "actual_CLI_postwarmup_resume": {
+      "A": {
+        "updates": 14,
+        "all_state_bit_exact": true,
+        "phases": [
+          {
+            "name": "matcher_warmup",
+            "branch": "warmup",
+            "domain": "synthetic_static",
+            "updates": 2,
+            "lr": 0.0001,
+            "active": [
+              "matcher"
+            ],
+            "before": {
+              "matcher": "d46c01f48886c67e0ce9d0297997dea1c04e31d609ef1c19373ba04f6eadb97c",
+              "reconstruction": "c7b35365adfbe4100b9d647a0470431feaad0ba202c03d35584d8b1fd85b7dc9",
+              "detail_net": "96e19874085611840f7d6af74c102a611f1b5b1a205228481d442a1446609708",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "after": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "c7b35365adfbe4100b9d647a0470431feaad0ba202c03d35584d8b1fd85b7dc9",
+              "detail_net": "96e19874085611840f7d6af74c102a611f1b5b1a205228481d442a1446609708",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "max_gradient": {
+              "matcher": 0.09194990247488022,
+              "reconstruction": 0.0,
+              "detail_net": 0.0,
+              "temporal_corrector": 0.0
+            },
+            "strict_deterministic": false
+          },
+          {
+            "name": "static_fusion",
+            "branch": "alpha",
+            "domain": "synthetic_static",
+            "updates": 2,
+            "lr": 0.0002,
+            "active": [
+              "reconstruction"
+            ],
+            "before": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "c7b35365adfbe4100b9d647a0470431feaad0ba202c03d35584d8b1fd85b7dc9",
+              "detail_net": "96e19874085611840f7d6af74c102a611f1b5b1a205228481d442a1446609708",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "after": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "d736021a0898946e4b96c77f789837784f588e9fe3637e2e78d5990cc6101e30",
+              "detail_net": "96e19874085611840f7d6af74c102a611f1b5b1a205228481d442a1446609708",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "max_gradient": {
+              "matcher": 0.0,
+              "reconstruction": 0.05101470276713371,
+              "detail_net": 0.0,
+              "temporal_corrector": 0.0
+            },
+            "strict_deterministic": true
+          },
+          {
+            "name": "static_detail",
+            "branch": "detail",
+            "domain": "synthetic_static",
+            "updates": 2,
+            "lr": 0.0001,
+            "active": [
+              "detail_net",
+              "reconstruction"
+            ],
+            "before": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "d736021a0898946e4b96c77f789837784f588e9fe3637e2e78d5990cc6101e30",
+              "detail_net": "96e19874085611840f7d6af74c102a611f1b5b1a205228481d442a1446609708",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "after": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "3ca3e344cea96c2300caabbaaa31dd622ea9b767cbc684391bdce0f3344b674d",
+              "detail_net": "b36177d148a577b112c49afc6bd17a0fea3d742d588044234109b05fa656773a",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "max_gradient": {
+              "matcher": 0.0,
+              "reconstruction": 0.10207708925008774,
+              "detail_net": 0.007613165769726038,
+              "temporal_corrector": 0.0
+            },
+            "strict_deterministic": true
+          },
+          {
+            "name": "motion_fusion",
+            "branch": "alpha",
+            "domain": "synthetic_motion",
+            "updates": 2,
+            "lr": 0.0002,
+            "active": [
+              "reconstruction"
+            ],
+            "before": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "3ca3e344cea96c2300caabbaaa31dd622ea9b767cbc684391bdce0f3344b674d",
+              "detail_net": "b36177d148a577b112c49afc6bd17a0fea3d742d588044234109b05fa656773a",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "after": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "b5ddcb20d19c75ce434fec5ab0c5020e56fb8508228b7402b85b953ca8345151",
+              "detail_net": "b36177d148a577b112c49afc6bd17a0fea3d742d588044234109b05fa656773a",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "max_gradient": {
+              "matcher": 0.0,
+              "reconstruction": 0.08744818717241287,
+              "detail_net": 0.0,
+              "temporal_corrector": 0.0
+            },
+            "strict_deterministic": true
+          },
+          {
+            "name": "motion_detail",
+            "branch": "detail",
+            "domain": "synthetic_motion",
+            "updates": 2,
+            "lr": 0.0001,
+            "active": [
+              "detail_net",
+              "reconstruction"
+            ],
+            "before": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "b5ddcb20d19c75ce434fec5ab0c5020e56fb8508228b7402b85b953ca8345151",
+              "detail_net": "b36177d148a577b112c49afc6bd17a0fea3d742d588044234109b05fa656773a",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "after": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "e7390d0817b436e1f9ac9927d4a9f1135310761922e003074b589c67064e4c0f",
+              "detail_net": "865dc1e59febd2e5f503fb8cc4f35f355f50eb877be2dbb97df9c6cd3c37a1fb",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "max_gradient": {
+              "matcher": 0.0,
+              "reconstruction": 0.07164374738931656,
+              "detail_net": 0.030910423025488853,
+              "temporal_corrector": 0.0
+            },
+            "strict_deterministic": true
+          },
+          {
+            "name": "real_fusion",
+            "branch": "alpha",
+            "domain": "real",
+            "updates": 2,
+            "lr": 2e-05,
+            "active": [
+              "reconstruction"
+            ],
+            "before": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "e7390d0817b436e1f9ac9927d4a9f1135310761922e003074b589c67064e4c0f",
+              "detail_net": "865dc1e59febd2e5f503fb8cc4f35f355f50eb877be2dbb97df9c6cd3c37a1fb",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "after": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "0abe7b0073944b84400115b013db9d0d999d35c44920890695ba4c8240bceb13",
+              "detail_net": "865dc1e59febd2e5f503fb8cc4f35f355f50eb877be2dbb97df9c6cd3c37a1fb",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "max_gradient": {
+              "matcher": 0.0,
+              "reconstruction": 0.011169950477778912,
+              "detail_net": 0.0,
+              "temporal_corrector": 0.0
+            },
+            "strict_deterministic": true
+          },
+          {
+            "name": "real_detail",
+            "branch": "detail",
+            "domain": "real",
+            "updates": 2,
+            "lr": 2e-05,
+            "active": [
+              "reconstruction",
+              "temporal_corrector"
+            ],
+            "before": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "0abe7b0073944b84400115b013db9d0d999d35c44920890695ba4c8240bceb13",
+              "detail_net": "865dc1e59febd2e5f503fb8cc4f35f355f50eb877be2dbb97df9c6cd3c37a1fb",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "after": {
+              "matcher": "9c5f683b6bdd76a6fbfbc95cac3d1c73d0b315b6f21ff325974fd963579daa9a",
+              "reconstruction": "397ebabf980a6f2e5bd6e3b92b00de6ed962029d0b75df751785ee4a10c9ae85",
+              "detail_net": "865dc1e59febd2e5f503fb8cc4f35f355f50eb877be2dbb97df9c6cd3c37a1fb",
+              "temporal_corrector": "86b17e049bda371213b6ce73b15e6b0ddafeb65c654b58debc394c2c188764e1"
+            },
+            "max_gradient": {
+              "matcher": 0.0,
+              "reconstruction": 0.005693449173122644,
+              "detail_net": 0.0,
+              "temporal_corrector": 0.04959762096405029
+            },
+            "strict_deterministic": true
+          }
+        ]
+      },
+      "B": {
+        "updates": 10,
+        "all_state_bit_exact": true,
+        "phases": [
+          {
+            "name": "matcher_warmup",
+            "branch": "warmup",
+            "domain": "real",
+            "updates": 2,
+            "lr": 0.0001,
+            "active": [
+              "matcher"
+            ],
+            "before": {
+              "matcher": "d46c01f48886c67e0ce9d0297997dea1c04e31d609ef1c19373ba04f6eadb97c",
+              "reconstruction": "c7b35365adfbe4100b9d647a0470431feaad0ba202c03d35584d8b1fd85b7dc9",
+              "detail_net": "96e19874085611840f7d6af74c102a611f1b5b1a205228481d442a1446609708",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "after": {
+              "matcher": "0faf2046ac2bcb7032ec03d7b8e2e2d7ce3d0b15ff7442faf509a8861f595182",
+              "reconstruction": "c7b35365adfbe4100b9d647a0470431feaad0ba202c03d35584d8b1fd85b7dc9",
+              "detail_net": "96e19874085611840f7d6af74c102a611f1b5b1a205228481d442a1446609708",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "max_gradient": {
+              "matcher": 0.3086335062980652,
+              "reconstruction": 0.0,
+              "detail_net": 0.0,
+              "temporal_corrector": 0.0
+            },
+            "strict_deterministic": false
+          },
+          {
+            "name": "initial_fusion",
+            "branch": "alpha",
+            "domain": "real",
+            "updates": 2,
+            "lr": 0.0002,
+            "active": [
+              "reconstruction"
+            ],
+            "before": {
+              "matcher": "0faf2046ac2bcb7032ec03d7b8e2e2d7ce3d0b15ff7442faf509a8861f595182",
+              "reconstruction": "c7b35365adfbe4100b9d647a0470431feaad0ba202c03d35584d8b1fd85b7dc9",
+              "detail_net": "96e19874085611840f7d6af74c102a611f1b5b1a205228481d442a1446609708",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "after": {
+              "matcher": "0faf2046ac2bcb7032ec03d7b8e2e2d7ce3d0b15ff7442faf509a8861f595182",
+              "reconstruction": "7676f220fffcb7c54115a3e2a911a6618fc099bf25438a556ed901bd0cf2777c",
+              "detail_net": "96e19874085611840f7d6af74c102a611f1b5b1a205228481d442a1446609708",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "max_gradient": {
+              "matcher": 0.0,
+              "reconstruction": 0.007837140932679176,
+              "detail_net": 0.0,
+              "temporal_corrector": 0.0
+            },
+            "strict_deterministic": true
+          },
+          {
+            "name": "initial_detail",
+            "branch": "detail",
+            "domain": "real",
+            "updates": 2,
+            "lr": 0.0001,
+            "active": [
+              "detail_net",
+              "reconstruction"
+            ],
+            "before": {
+              "matcher": "0faf2046ac2bcb7032ec03d7b8e2e2d7ce3d0b15ff7442faf509a8861f595182",
+              "reconstruction": "7676f220fffcb7c54115a3e2a911a6618fc099bf25438a556ed901bd0cf2777c",
+              "detail_net": "96e19874085611840f7d6af74c102a611f1b5b1a205228481d442a1446609708",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "after": {
+              "matcher": "0faf2046ac2bcb7032ec03d7b8e2e2d7ce3d0b15ff7442faf509a8861f595182",
+              "reconstruction": "d514060468479a95df9dd8fc8e3b325795923dde9207b29ae7b23e2faab9d80c",
+              "detail_net": "dadb35a3a42cad0f27b79cbb5861e4ea5d326a265bfe390a4bd3399eafda8090",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "max_gradient": {
+              "matcher": 0.0,
+              "reconstruction": 0.04677778109908104,
+              "detail_net": 0.0022020372562110424,
+              "temporal_corrector": 0.0
+            },
+            "strict_deterministic": true
+          },
+          {
+            "name": "real_fusion",
+            "branch": "alpha",
+            "domain": "real",
+            "updates": 2,
+            "lr": 2e-05,
+            "active": [
+              "reconstruction"
+            ],
+            "before": {
+              "matcher": "0faf2046ac2bcb7032ec03d7b8e2e2d7ce3d0b15ff7442faf509a8861f595182",
+              "reconstruction": "d514060468479a95df9dd8fc8e3b325795923dde9207b29ae7b23e2faab9d80c",
+              "detail_net": "dadb35a3a42cad0f27b79cbb5861e4ea5d326a265bfe390a4bd3399eafda8090",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "after": {
+              "matcher": "0faf2046ac2bcb7032ec03d7b8e2e2d7ce3d0b15ff7442faf509a8861f595182",
+              "reconstruction": "71caaad62f57db1b849debdf6899714b19ad1232cc4ecef3908aa552fedea77e",
+              "detail_net": "dadb35a3a42cad0f27b79cbb5861e4ea5d326a265bfe390a4bd3399eafda8090",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "max_gradient": {
+              "matcher": 0.0,
+              "reconstruction": 0.012851539999246597,
+              "detail_net": 0.0,
+              "temporal_corrector": 0.0
+            },
+            "strict_deterministic": true
+          },
+          {
+            "name": "real_detail",
+            "branch": "detail",
+            "domain": "real",
+            "updates": 2,
+            "lr": 2e-05,
+            "active": [
+              "reconstruction",
+              "temporal_corrector"
+            ],
+            "before": {
+              "matcher": "0faf2046ac2bcb7032ec03d7b8e2e2d7ce3d0b15ff7442faf509a8861f595182",
+              "reconstruction": "71caaad62f57db1b849debdf6899714b19ad1232cc4ecef3908aa552fedea77e",
+              "detail_net": "dadb35a3a42cad0f27b79cbb5861e4ea5d326a265bfe390a4bd3399eafda8090",
+              "temporal_corrector": "7a7a46adb83a8f92f5fcb2714c11c30ef72df647c3a3a617da58b0f9f9c098bf"
+            },
+            "after": {
+              "matcher": "0faf2046ac2bcb7032ec03d7b8e2e2d7ce3d0b15ff7442faf509a8861f595182",
+              "reconstruction": "194997573766decce717c5bc8a646c4d12a8cf80b9a4417fd2db82404493fd5a",
+              "detail_net": "dadb35a3a42cad0f27b79cbb5861e4ea5d326a265bfe390a4bd3399eafda8090",
+              "temporal_corrector": "de6ee1459d3d3f30e0ad2b213485a4572b1456bddc024f36fb414f40cdcb7512"
+            },
+            "max_gradient": {
+              "matcher": 0.0,
+              "reconstruction": 0.025467734783887863,
+              "detail_net": 0.0,
+              "temporal_corrector": 0.09714362770318985
+            },
+            "strict_deterministic": true
+          }
+        ]
+      }
+    }
+  },
+  "identity": {
+    "files": {
+      "DEPLOYMENT_MANIFEST.json": "0eb917f5e9b70c290cbf4bc57eae13bfdb819cbdc316af7e8a327524dac1df00",
+      "EXPECTED_PACKAGES.json": "ea97f1aeb460ff05a07e0a41e63729b7441a46840277a1bdcfe9c2be1258d148",
+      "MODEL_SELECTION.json": "8391016dc65f52e59d5c0fdc5cc544481c2c7d75a9aa28ee2a93c2cf4369a6c1",
+      "NEW_DATASET_PLAN.json": "94b59127e8d7e2f19c338fefe910b556c71dc396b0bfbe785c5cc74fc564f0c7",
+      "NEW_SENSOR_CONTENT_REPORT.json": "5c6c544b142ea70a5e33dda9fdbd542085b239eec47f1a916c46369ee872b538",
+      "USER_AUTHORIZATION.json": "f93c26f28de4532adf2c3d2a67f0d8944a174ee6bd44205cd806ce25d11f7637",
+      "calibration.json": "58ee24e8f2833e5b223f57259a41cc6ae9d68666368cc9e565af4fe75b1388cd",
+      "calibration_profile.py": "69369bb8cf7f31bd1a0a3092359107ca6a2065c8fee48930208a9748ad726166",
+      "config.json": "fd8f77c27aff90e2bce016c26229c611121a068f2daa085c8f71ba9b335ff1d7",
+      "correspondence.py": "c78a0f8cc75affb14017a74422bd41e806d80c55d6a58e34c3eb0c2a6d9e6286",
+      "data.py": "3779f6bebf688a024df738b8be3fca97d091787be66056a7c82bab07538b8e6a",
+      "disjoint_rawguide_v13.py": "7ece1759dc355731d20a86b7f1f7aad18bbc1afc1473599b522fc10c99b75fed",
+      "evidence/PRIOR_FINAL_TRAINING_AUDIT.json": "656e00554b644af0d7651f4217b4322bc77557a3564bb7af4722437172f507e4",
+      "evidence/PRIOR_FORMAL_DATA_INVENTORY.json": "191f411836a16e5867d06590eb0d871b2701bfa7a8a72e9eaf3a654d1bac3091",
+      "evidence/PRIOR_FORMAL_PRECHECK.json": "f4408b0d5453c6ad57eca5d63d8df324c73528061da1c9b194c40d0b393048bc",
+      "evidence/PRIOR_FROZEN_IDENTITY.json": "c5bc1823677976bb27ba8f1bfc96534b0d6aef326ee4bcf9ecbd07b9ded51c40",
+      "evidence/PRIOR_REAL_ROOT_BASELINE.json": "199786ff069b5fdaba18948d3ee654dac2c64409c1fbd35a3dc6774a7466bccd",
+      "final_training_audit.py": "ac20d74405cae42811c2bd49c8965c3786b89d5a33629be2b92115f266b9932d",
+      "golden_capture.py": "8eb30a28003aa62566ba9ef48fcff70a4bae6fa7894a3600984cad1889447d9e",
+      "h5_scene.py": "36786ac02337e51275d8c28af584d4dd10778170852a33fb27c1c0a51e4f27cf",
+      "inference.py": "adba89559f648591ec8b6781502768fb92c983acb6c8161b3b43ea0aabe09248",
+      "model.py": "d30943e35b73cc5f83c0f753db3cb00dca783747064266a7b12ff397423bd9b5",
+      "motion.py": "90d11961db61c010c7c59df21847715f22f0a534e8c1d68a4007a29b4c900848",
+      "multiband_temporal_v14.py": "791b77a3f35960208deb7a4db3be8a6787ee9d40c04cc7b5a527f2bf1c4c0799",
+      "multiscale.py": "d58b9339a8885e05ae7a4981fc31b31fa903f7ca1c4bf1638e741a82f34c6f37",
+      "orchestrate_remote.py": "499881b7642b03278f80cddd5f72373b6cd507a68dff96145fca705d759b0439",
+      "paired_synthetic_v11.py": "0cfa8ceb0566c03cd323f4d0ab10317c526b6dac9f010caf01fc0fbd98deb65f",
+      "pipeline.py": "54634753a3cb76e3b9e805ef1551aa95d936e16bfe70b1f5353a31eda301f593",
+      "precheck_v8.py": "a1144b8d3cb7b3a6da0e6bd1ed5198455a3d67da3fc1b1ea037aed007357d9eb",
+      "preview_isp.py": "184afd60f8e76b403967af565b48eda4c9a9d92d5a5c9b3ac3845d237142eff1",
+      "raw_target_v8.py": "93f2ce72625340c59f0621fd510cffade16a27ff376c1c4803531e6d74a2c840",
+      "split_audit.py": "a1c615e7b7edaab3c532189308ee334a5bb7e85a6f4fe29cf74789636bbaf742",
+      "splits.json": "4b5c6d78e49e5a39fe143c8b416ef7445ec98634a46fbacfa325e64fd28c3756",
+      "temporal_consistency_v11.py": "d8f2ea551978f6b5211646444c4be80dd333c5ab8463f9c8fc84f48a0113d123",
+      "temporal_data_v8.py": "28337dc8348aa9652dba56d1979c7544043a0a99d7c56d5f161dd5400809482b",
+      "temporal_v8.py": "d9199de199f79f0556213aa48348f32b7454524c6e9c8150eee843a219df8051",
+      "texture_data.py": "7765e90cf1d60339883c669f13ad0bd279f999019b94618f332d7e67929a1f6f",
+      "texture_losses.py": "584e2d3b8e26876e80213d3b68a9327fd7d2dd4a60523d9b66c27714a6a3279a",
+      "train_v8.py": "01cabdc4bd9ae2a6428be5e5859212262952fc8b336cb8238400dd9101115f89",
+      "training_lib.py": "c0ccb175e9a0c080d3b9d6e707d99267d86d00f35a7f9a1b7318874cf08c3309"
+    },
+    "selection_sha256": "8391016dc65f52e59d5c0fdc5cc544481c2c7d75a9aa28ee2a93c2cf4369a6c1"
+  },
+  "status": "passed",
+  "smoke_weights_used_for_production": false,
+  "limitations": [
+    "Engineering fixtures only, not efficacy evaluation or independent statistical tests.",
+    "CUDA matcher warmup nondeterminism retained; no bitwise warmup or OS-crash recovery certification.",
+    "MIS20S1/SC635HAI source/operator proxy limitations retained; no native sensor-operator equivalence claimed.",
+    "CityAlley quasi-static only; source-video-level statistical independence is not claimed."
+  ]
+}

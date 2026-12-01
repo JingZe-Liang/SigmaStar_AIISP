@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "time": 1794201446.9301946,
+  "local_package": "F:\\project\\session_2\\output_v8\\fusionv8",
+  "source_frozen_files_verified": 55,
+  "all_source_and_AB_weight_SHA_equal_remote": true,
+  "weights": {
+    "A": "f114eb8199b32dd583a0637034ed26658339104528ba8548a8257dfee19db94e",
+    "B": "caa88b5fa98e65998ee22a415ace9724d448ed9ff4d72d316424363e16e9783d"
+  },
+  "core_model_objective_sampler_precision_files_unchanged": true,
+  "train_v8_non_filesystem_functions_AST_identical": true,
+  "python_syntax_checked": true,
+  "CLI_help_all_commands_passed": true,
+  "Windows_204_input_path_prepare_passed": true,
+  "Windows_exclusive_lock_passed": true,
+  "Linux_actual_dependency_and_both_checkpoint_strict_load_passed": true,
+  "Linux_actual_train_validation_reader_checked": true,
+  "Linux_204_HDF5_full_SHA_and_schema_passed": true,
+  "four_sensor_CPU_forward_all_outputs_equal_original": true,
+  "native_resolution_CPU_single_frame_inference_both_routes_and_all_5_MP4_types_passed": true,
+  "smoke_MP4_count": 10,
+  "formal_training_launched": false,
+  "optimizer_updates_executed_during_packaging": 0,
+  "full_40000_retraining_rerun": false,
+  "full_portable_AMP_resume_precheck_rerun": false,
+  "Windows_PyTorch_training_or_forward_executed": false,
+  "all_training_and_inference_required_source_modules_included": true,
+  "datasets_included": false,
+  "source_environment": {
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.2.6",
+      "opencv-python": "4.10.0",
+      "h5py": "3.16.0",
+      "imageio-ffmpeg": "0.6.0"
+    },
+    "cuda": "12.8",
+    "cudnn": 91900
+  },
+  "portable_vs_frozen_changes": "See PORTABILITY_CHANGES.json",
+  "verification_evidence": "verification/"
+}

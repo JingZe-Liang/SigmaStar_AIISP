@@ -1,0 +1,32 @@
+{
+  "scope": "Filesystem, run identity, entrypoints and portable precheck only; no model/objective/sampler/precision/curriculum changes",
+  "patches": {
+    "h5_scene.py": "Authorized HDF5 root allowlist supplied by CLI environment; no pixel/calibration changes",
+    "train_v8.py": "Skip POSIX directory fsync on Windows; checkpoint contents, optimizer, RNG, curriculum unchanged",
+    "pipeline.py": "Cross-platform exclusive run lock; fixed 40000 A/B pipeline unchanged; explicit --resume permits resuming a saved paused state only after pause.request is deliberately removed",
+    "precheck_v8.py": "Relocation-aware HDF5 SHA/data inventory; all original engineering checks retained; golden reference is bundled formal40000 code and A final, without previous experiment dependency"
+  },
+  "model_modules_SHA_unchanged": {
+    "calibration_profile.py": "69369bb8cf7f31bd1a0a3092359107ca6a2065c8fee48930208a9748ad726166",
+    "correspondence.py": "c78a0f8cc75affb14017a74422bd41e806d80c55d6a58e34c3eb0c2a6d9e6286",
+    "data.py": "3779f6bebf688a024df738b8be3fca97d091787be66056a7c82bab07538b8e6a",
+    "disjoint_rawguide_v13.py": "7ece1759dc355731d20a86b7f1f7aad18bbc1afc1473599b522fc10c99b75fed",
+    "final_training_audit.py": "ac20d74405cae42811c2bd49c8965c3786b89d5a33629be2b92115f266b9932d",
+    "golden_capture.py": "8eb30a28003aa62566ba9ef48fcff70a4bae6fa7894a3600984cad1889447d9e",
+    "inference.py": "adba89559f648591ec8b6781502768fb92c983acb6c8161b3b43ea0aabe09248",
+    "model.py": "d30943e35b73cc5f83c0f753db3cb00dca783747064266a7b12ff397423bd9b5",
+    "motion.py": "90d11961db61c010c7c59df21847715f22f0a534e8c1d68a4007a29b4c900848",
+    "multiband_temporal_v14.py": "791b77a3f35960208deb7a4db3be8a6787ee9d40c04cc7b5a527f2bf1c4c0799",
+    "multiscale.py": "d58b9339a8885e05ae7a4981fc31b31fa903f7ca1c4bf1638e741a82f34c6f37",
+    "paired_synthetic_v11.py": "0cfa8ceb0566c03cd323f4d0ab10317c526b6dac9f010caf01fc0fbd98deb65f",
+    "preview_isp.py": "184afd60f8e76b403967af565b48eda4c9a9d92d5a5c9b3ac3845d237142eff1",
+    "raw_target_v8.py": "93f2ce72625340c59f0621fd510cffade16a27ff376c1c4803531e6d74a2c840",
+    "split_audit.py": "a1c615e7b7edaab3c532189308ee334a5bb7e85a6f4fe29cf74789636bbaf742",
+    "temporal_consistency_v11.py": "d8f2ea551978f6b5211646444c4be80dd333c5ab8463f9c8fc84f48a0113d123",
+    "temporal_data_v8.py": "28337dc8348aa9652dba56d1979c7544043a0a99d7c56d5f161dd5400809482b",
+    "temporal_v8.py": "d9199de199f79f0556213aa48348f32b7454524c6e9c8150eee843a219df8051",
+    "texture_data.py": "7765e90cf1d60339883c669f13ad0bd279f999019b94618f332d7e67929a1f6f",
+    "texture_losses.py": "584e2d3b8e26876e80213d3b68a9327fd7d2dd4a60523d9b66c27714a6a3279a",
+    "training_lib.py": "c0ccb175e9a0c080d3b9d6e707d99267d86d00f35a7f9a1b7318874cf08c3309"
+  }
+}

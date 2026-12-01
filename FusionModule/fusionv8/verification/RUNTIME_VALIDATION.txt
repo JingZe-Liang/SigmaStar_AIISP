@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "files": 98,
+  "model_version": 8,
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "versions": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.2.6",
+    "cv2": "4.10.0",
+    "h5py": "3.16.0",
+    "imageio_ffmpeg": "0.6.0"
+  },
+  "cuda_available": true,
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "both_final40000_loaded_strict_finite": true
+}
+
+{
+  "status": "prepared",
+  "work_dir": "/home/zihancao/Projects/FGRF_texture_v7/experiments/v8_code_package_20261109/validation_workspace",
+  "training_started": false,
+  "successful_updates_per_route": 40000,
+  "phases_A": [
+    3000,
+    2500,
+    2500,
+    4000,
+    4000,
+    12000,
+    12000
+  ],
+  "phases_B": [
+    3000,
+    9250,
+    9250,
+    9250,
+    9250
+  ],
+  "next_step": "precheck"
+}
+
+{"status": "running", "scene": "mis20s1/645x/scene1", "frame": 1, "frames": 1, "time": 1794201142.8228974}
+{"status": "complete", "output": "/home/zihancao/Projects/FGRF_texture_v7/experiments/v8_code_package_20261109/inference_smoke_mp4", "reports": "/home/zihancao/Projects/FGRF_texture_v7/experiments/v8_code_package_20261109/inference_smoke_mp4_reports", "mp4_count": 10}
+
+{"status": "passed", "package": "/home/zihancao/Projects/FGRF_texture_v7/experiments/v8_code_package_20261109/portable_validation", "doctor": "passed", "prepare": "passed", "actual_CPU_native_inference": "passed", "smoke_videos": 10, "formal_training_started": false}

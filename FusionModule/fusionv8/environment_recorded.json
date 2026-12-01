@@ -1,0 +1,12 @@
+{
+  "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "numpy": "2.2.6",
+    "opencv-python": "4.10.0",
+    "h5py": "3.16.0",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "cuda": "12.8",
+  "cudnn": 91900
+}

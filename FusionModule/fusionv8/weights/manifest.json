@@ -1,0 +1,20 @@
+{
+  "model": "FGRFv8",
+  "recommended_route": "A",
+  "weights": {
+    "A": {
+      "path": "weights/A/final.pt",
+      "sha256": "f114eb8199b32dd583a0637034ed26658339104528ba8548a8257dfee19db94e",
+      "bytes": 19764791,
+      "parameters": 4929100,
+      "successful_updates": 40000
+    },
+    "B": {
+      "path": "weights/B/final.pt",
+      "sha256": "caa88b5fa98e65998ee22a415ace9724d448ed9ff4d72d316424363e16e9783d",
+      "bytes": 19756343,
+      "parameters": 4929100,
+      "successful_updates": 40000
+    }
+  }
+}

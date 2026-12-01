@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.tmp
+runs/
+outputs/
+# Keep frozen/runs/ and weights/ as package evidence and supplied models.
+!frozen/runs/
+!frozen/runs/**

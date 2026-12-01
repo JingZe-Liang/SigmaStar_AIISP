@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "all_train_v8_functions_except_filesystem_save_AST_identical": true,
+  "unchanged_computation_files": [
+    "model.py",
+    "correspondence.py",
+    "motion.py",
+    "multiscale.py",
+    "temporal_v8.py",
+    "inference.py",
+    "preview_isp.py",
+    "texture_losses.py",
+    "texture_data.py",
+    "training_lib.py",
+    "paired_synthetic_v11.py",
+    "disjoint_rawguide_v13.py",
+    "raw_target_v8.py",
+    "temporal_consistency_v11.py",
+    "multiband_temporal_v14.py",
+    "temporal_data_v8.py",
+    "calibration_profile.py"
+  ]
+}

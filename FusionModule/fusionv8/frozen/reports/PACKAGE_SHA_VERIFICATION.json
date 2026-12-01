@@ -1,0 +1,2459 @@
+{
+  "status": "passed",
+  "hdf5": 204,
+  "rows": [
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_001_030.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "d7a0474e8f830810018a361c6eab4811dd32bc4045ef9de061d3317ed49b0a01",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_031_060.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "f9f93d88ddf18c99ab62e5fff1003b1cc8d513323b1f80853206d0436f7710f8",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_061_090.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "51489efca165974c7712f8365d59ea7bbd89bcb6e0df8aa1bcd338bbdf9f8fe5",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_091_120.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "afe532086965c8a6b1803fca35f4cf4e8f73719c56f21aa51f4ea12d0963201b",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_121_150.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "80b2e7e6e0f6265191de7bd69cf91c31e47b620c8df5b82b941cd873c105941b",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_151_180.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "5e69445d199e353bd02a45c7382d0df81c8c6206fb18388fc44025fa354fb387",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_181_210.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "1d14fef95f8499578e76fb941c74e6b7ac5ba2b33ff4e323351460ac411146f6",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_211_240.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "f023d1666f7513a936ae9ca5372de193ada00767388411adf327e911e8d229ad",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_241_270.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "fbc7a4c2788a5b59e8060de91a77e4e07a54748a25e2ff29b5f5a62fdbdff2ba",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_271_300.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "80121879453e800538f60af16c019fdac689cabd3575b44d7f88d57a69632e13",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_301_330.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "2f49f377d8f231075c5b350e650bd621603db48bf0df7fcf31d951002ba18d18",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_331_360.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "7f568bd3ea31d9d85449403677c60c7958f01009017ac23c461f32eeb37dd979",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_361_390.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "81e99170623a06cf7413a1746827cf166dffc70d18daa5b3e0437917c87feb2b",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_391_420.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "39b487ffedefcdcee3b4840218f25df0d7c404676b07af5cab164031d714d273",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_421_450.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "7fc797f2ace24533e875e1c9599ad6a6792c2d90027d7b09ce7cba0bf01bc0fc",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_451_480.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "34ce84d2e29f32baa483cdabe879526b795ba3e8a1b1067157a74c90c28a362a",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_481_510.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "827dca6c35210e54a24576b3be8822e8bd7014b1554a2053de8f7e1c5211a9a0",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_511_540.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "2c77265ecb32634b3561b173b0b6af5623b1607a734277ce12f9a013ed206258",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_541_570.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "cfd977719d037619272cd4bdc8d6898f422b271518603270140f77b9a871a096",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_CityAlley_571_600.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "4668fd54f4a126c23d47037eee61c836b43d1fde7e236f6896ea041c9722d563",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_001_030.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "ca74a056f0de0de9e4458fc162b484f1201c020eb683e93a862e169388ea8639",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_031_060.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "2dde0f4bbb600a7f83db187d31f15c0865dda7ce8b02d4a29faccaeebb5805f8",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_061_090.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "4c8f2758b19c9d35313d9468a5190f60f66b947b37e878378e76ee252e497408",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_091_120.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "e2d1f22a40fcca7e986afd02f52cc80942e57040d240d54d418c6afede8af7f5",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_121_150.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "5f255f9d94c0a5155d45a543f17a57e23b0a8772f0b0e19e8ab212f7bc47a9fc",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_151_180.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "2fab0209f7745d8dcbcf594ab9d8d85a44e156955bae3c3a9648d3d51a7679f6",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_181_210.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "b73b5d8daf498077808232a4cafba1974d9d08b2a62f94d1917b932582b7b801",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_211_240.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "b116c8999b5efee8fdf5c6ce1869c1486674ec71d1bca7680f16e3cbdbf97de8",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_241_270.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "aa8ebfe283977f59911ee79520bd1c749616f079c6c438d57c862b031da58430",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_271_300.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "cff260b95150a6adfc28a3d19598c96f8c5b75836d9baa977f9bc0dc55251ba0",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_301_330.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "e7151c5d402a4e79787099f3c1f00ad59386f181a0c21204fc27f980e2e332d1",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_331_360.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "a48201d9230e1ee3d69b64b1b5d50f667dbf0c481272b524a941a47c6e95fed4",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_361_390.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "f07152f89b1813869dc457b380ca9635018f322a2a2e6d3c1d90b386547d44b2",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_391_420.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "1c5d294557f531bc93458975febd47989e397ebc500faf1b2e89e6c88f6a9996",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_421_450.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "eae707bcba9890a0a76cc2e8f649a9f78aba1df472e122c49257d761cc3153a8",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_451_480.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "5c22237a75d95333f79e4e769fcd8d16f89ef75dfe663d34b8084853dbe83dd8",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_481_510.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "fb7ca762749d53505b1803705558244a5308809c72491a6fe49db3dcc05a4e95",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_511_540.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "49659a58026a83867ba93284f2680e03f34ae407cdb4fde30ed992fa8fbbd918",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_541_570.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "66875b0e1d0a84281b14d315c35b2fcc07d64ab5a993bc795dc2455e4d2c4b26",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_CityAlley_571_600.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "a71421523d456a7550dc9ecedbda8e580dee5cdd43d0590c501074ba2b09e5b4",
+      "training_group": "quasi_static",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_RaceNight_520_549.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "c16b2bbfa80ec585422083d0ef62ca5e130fb7b464e888a79f697808ae98229b",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_001_030.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "e5be3c6f137e72525dadd7a1b4c4f8dc567da72d992a98ad3525f5812202f71a",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_031_060.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "6c9f64f5b22f4acae48ca60cc0c566c8bc6e9137e83ced114917de25d14032ef",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_061_090.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "9aecba5646dad864db291e3df65658c236697fe74c8ddc5e8fb29d98dc7a0561",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_091_120.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "75155d67140abb42c4530a5117caabfaf456c983caa5d33e530cf058b9c4bed2",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_121_150.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "70f69e93cb536bc1810642f30b56b8485e8df24cfed103ee9de75f8f0931fd1a",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_151_180.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "c244a66ba3b078171ced6e08b2469fcb09dd3223297f082dea59f727beca753f",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_181_210.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "523fc84dc47249f21536aeb01685983076c5778f6502768d4cbebc62e888a3f6",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_211_240.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "702a4172b828604953d5b833cfb7eb35967818e29cb91eecd9210d9ef2993a03",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_241_270.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "abc67416ecf9017cb77bd51262dfe059e539d1360bfaee18a8b779dc3f12c210",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_271_300.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "a6e868c0206796fd0e0074b7f550249734c4150492b3c6d56e6e62e7a140098d",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_301_330.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "359aabb962a48ba0645f916d6c2979af0718e4af645418173a9f17358e92bbec",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_331_360.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "e8eb73d4b6e25f2b3c7d9d90f48d40a3bb65bcc3360fb33599aa155fad27498a",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_361_390.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "4b1defd7988a9f2bcfc0d58eb6e5db04ae9aba1663368c8241a1d2d27e0905d5",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_391_420.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "4cb577a6178758dd44ba2c159b9fb97cd04aace7c3763817d48508891a5a415a",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_421_439.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        19,
+        1520,
+        2688
+      ],
+      "sha256": "2fa408ad65584c64f4423b5797e89d04fb3c1ac2e989f13489ef51a00f776c73",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_483_512.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "7fd3949d459547917aa1a64dbd81dcc8ff620a804455de0bd072286060a8adf3",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_513_542.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "f656123c5951fae80671ffded765acfe08c7a8ed73ab1edc831c9912091b3407",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_543_572.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "9554170a8674f57f763045baa40d6f0d80281f046eeee8ac2e796e29dc6d9bf5",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_static_Twilight_573_600.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        28,
+        1520,
+        2688
+      ],
+      "sha256": "70ffe0480a46f34b83f6b29cd8926809fe12aad66ee00dbec9bc50bbba6f0c8c",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_RaceNight_520_549.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "459935dfcc8ad790190c38935eb683e6975fbd447d04dddf6f5cc270aeb6fbfe",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_001_030.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "18e3635b70a3144aedaa442213623c551b52ad880ae89c69a6eb2beee6824db7",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_031_060.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "8374339ebdc33ba943a8092ce5e30bd6c0c2bad11d632ed6d2f57c909dd6d31c",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_061_090.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "efd8e4e0b3ce082d83b4d051fa3c5c8cd2fd944acf2958a52e5abbe310b46c26",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_091_120.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "ed4c09ebefc64236050ea66bb163c996d71c474a0aa549765a725cf4f79f0c10",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_121_150.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "f8893635d888996c7f47d2d7020a6322eed42c26b95e3cb6b31c3454fe8a3d72",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_151_180.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "bfd17b6b7bc6d0bbe2aa4abfc3f9f7affcea8e2c4ac5043b53ade2f2460aaa86",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_181_210.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "2e15db2b90e4e026003dd1d6efc13af2f3f0c5252e7bf148f3f307a6bea38574",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_211_240.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "d89e45ecb0eede84b010cca163c3ce6be22b3e7012bd9ce98689edfaeeda28d0",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_241_270.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "22eac93a67ffc43c657b68161a95cd373516305901a25b49ee6ef5f0a9bcf01b",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_271_300.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "29b95a974298841009ea5494a49daa3890a5cba06db27fe341b9a43f9d2facd7",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_301_330.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "8508fd7d0f69fabbca8d5da5b58c8a54a5c491dcbc5652d813faff49c7b1d5fb",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_331_360.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "01efa2152b2a035f7fc7f0ec3c05bf41589460375f6507dd2e1b3417ce85ca0b",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_361_390.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "74b142dee853b64fe4c09aea1c40cbb291159b410ffc01a8a94585a8a2a4346a",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_391_420.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "5d4148022d026b69dc14e1196d94fb79990f5c6b26113e89c704c18c92ab4767",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_421_439.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        19,
+        1520,
+        2688
+      ],
+      "sha256": "62176c49c17988db2dc5201fe76ffdd7c1664536f0f96daaf465f9c469ff1b25",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_483_512.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "2b98c2f00480c0ebc9b0d6fbfded44807c8305eede9d4b83ab779eeaa83d22a5",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_513_542.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "4f3a268ecaa6f801f514686ac3d78431301b87cfd01704cb3f273c4ba7c4798b",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_543_572.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "401fa0027f067031bb544b2013be8b98d34297639ebe4f6aa0af8f65ad814778",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_static_Twilight_573_600.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        28,
+        1520,
+        2688
+      ],
+      "sha256": "74c8db3a73de182babdba8dd642e401ca27714a2feed702022d6d0f0c874c2cb",
+      "training_group": "motion",
+      "legacy_metadata_role": "static"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_001_030.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "dd4882dcb160888b78a0a030e34221f99412392fda63dcaf3d0ff1319580c1f8",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_031_060.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "ada33fc116e619f0235b0bb4099d6cc2e7a1aca33bac933187a13d0dd498bcb5",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_061_090.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "9861ff1796b68eefe77aca7756cd12a1a9bffab852d73031c99f93836428a799",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_091_120.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "cde118cd23c09e1164b83d464c7b343f4907a20386e862967e56cfc1a6163e43",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_121_150.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "77c33936d4e18f7a2ee4a8a99e97906390454b9edf257deaaa1dc8a5503303a0",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_151_180.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "b46ddcd643da9fd5d322131d59d747af2b2be71ebb7603fb58894973b918f263",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_181_210.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "cf5b1e58ddbfc99102069098f562f6543df843e9e0d7fdc4e6799095dc86efe9",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_211_240.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "7c57d5d6cf8bcf120b7f0be3e56558b9a48e90bcf4622478157a731ca966a8c3",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_241_270.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "1ec40cdfcc8b661afdd8cae5b54a19e7294d42e706c390aca500c21e2a4b58b0",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_271_300.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "762d4ca8104024126fd23f9de74c4b4735ffc6e614fee3d0a80c82d11831c15b",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_301_330.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "b0382f9db0b219946bbc594987733f64be04cdbc671a983bfb61f00b4be756ca",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_331_360.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "f0553840e28e2cef376c27a5974153e29db21c362cb8a25886bf0b6a3050daf4",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_361_390.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "6ef7049b8874e4b0c677a2bb09f1a62b175f6142e85d9e5c282a41c10c7926cd",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_391_420.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "bec547579087f23984db03e6ce8cc3dd7145305a6f6538510c4b4d8d05bb3019",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_421_450.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "42f757a704117274727d33c872ab030b7bb13c20b2561ca86e60416fe9175a82",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_451_480.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "4a62880a1fdb29f3e7903128e0ca3d61c4d297f2025a9b9f9e2193f7609b76fe",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_481_510.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "d12c77ef885ee7a2e6f6c813d69ac67cb1622385e22a97282f45c1890bb5be40",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_511_540.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "3b07d0fe9af97a20225e97422aa7764f56e0102a2841ad5d9468cc9befc2e314",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_541_570.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "4fe616d824551169d7c694d537244777e921c2d22975fa2c79309ecfe05624aa",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_HoneyBee_571_600.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "53508417ffcd7ac5d33e1e2d65f1d3b1f1e544add4a6bbc331e5521083792e12",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_RaceNight_001_030.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "b1b3c0aeb77f524e1343f0f7b02e47a8de96c2ac45d29914b999ad7fa5d51f2e",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_RaceNight_031_060.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "ae63bedd75c134936a6a6847220c6c4aedf518c55b2a596bb0c906a587c25d9e",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_RaceNight_061_090.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "c7dbf3b8ab81b32a1e71f3ff17cd60416f8eef41f09acc122b80bf817a91699a",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_RaceNight_091_120.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "9c72de81d893b9755f975ea2694d4fd1ced7ccbfcb18b9b45331491fb8b58db4",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_RaceNight_121_150.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "74c31f4d5c0a4b3c0820624973dd74af8699f14d2d484fb4d4db4e04c5bf1ef9",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_RaceNight_151_180.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "ee9a1984dd5ed0576233c2382b59377e871f890e9b9f798ecc96479c2d0cf83e",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_RaceNight_181_210.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "6102270b5f213e6f40a89c3edc20a79798890845c6965ea333790f232332dee7",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_RaceNight_211_239.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        29,
+        1520,
+        2688
+      ],
+      "sha256": "4a68ea88bd30a39022fdf3b0d7394569d9d2ea94a7b67aa0f5a207edc4c4897d",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_RaceNight_445_519.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        75,
+        1520,
+        2688
+      ],
+      "sha256": "e8dd8f3c3b73c974d4ba8b7f990697aa38ea24eded4846389b2dc5e14eb01f4b",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_RaceNight_552_594.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        43,
+        1520,
+        2688
+      ],
+      "sha256": "b5a506b46badc3c865f3088178168f0141350f63af2332cd29cdbecac771ba38",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc450ai_motion_Twilight_440_482.h5",
+      "sensor": "sc450ai",
+      "shape": [
+        43,
+        1520,
+        2688
+      ],
+      "sha256": "7ab65b7bbd5681185c9eeb780510f872c63abfc6c4bed2f55d146df508f39d42",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_001_030.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "ee989ecc8aeff924b89b64ff8a702d1d82f93e1893ee9e7814345f99a4e4c296",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_031_060.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "4100106f00ada8e09c7af18f1ed183007bbebc41a0b4d26a20f4732fae28f69c",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_061_090.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "9a3e14feba8dc7acdc336fe33903e1ce9aad810fa5a1df8a21a8d8d23cce3355",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_091_120.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "d9930cd48a08976afb3b8da829d450e7bfd47a0bd71b78dfa66d5b6f20b4d767",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_121_150.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "66991296bffaf99915437b9f3cff19bb65994ead9b137a8a18b02059bc587792",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_151_180.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "d19adb534e2397886192f24ee4d95a33d733780a02c52a8ebb640a3d0294f676",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_181_210.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "1cfd7ef6e85c3b286602c0fc99ebd6b2e73e251ed615295488a3fea755fabf10",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_211_240.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "0c45276c2836678731f4e78d50f899f7ad332f5d1579c4317b0cf005a08f00c3",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_241_270.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "02ed570872578436dceb4bff63efd543bd8ee2bf3fec29b658fae5d1d101e26c",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_271_300.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "8efb191ae723cecb5624c335ad4d9cf90dbf8b4a954dba7aee440cd4411cd446",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_301_330.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "2ad00cec235ecd1e5022747b30f5fcda9abbb8b8b752551bdb443c896adf9be8",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_331_360.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "c867809e50d93e4dd4229ddd167c2ce29d12315b4e0f790c5fcc45c76f181401",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_361_390.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "5c180f7922deb8e3feed164a7ff91038f6d21d9dc343c1e0df806947ad229d80",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_391_420.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "26245db8cba8a5c5e679cdfba5b4cdbaa40c70ed8f73f506fcd297ebd7e3abac",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_421_450.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "59f824f5b5b7b0f851d00a7dc02f3ab9701743410c6646644e474b93bfe1b7d6",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_451_480.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "adfce62325eb626f42edea1079c7e09938d25a64de34f59789b3ff6f5372986e",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_481_510.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "911625c14686dddd40723d93add18bba0aa39956e4d4572686da684ab1f667d9",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_511_540.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "c7d2ec2c3330090ae14670a0ee7de13679e0592bb5dadd8fb6c03bac170f1cca",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_541_570.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "7ad590468a181a5f4c34f087c446b2c6205a6f19733afe0234b18e60f74958c6",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_HoneyBee_571_600.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "c9620bdfe462c28b89d95cd308c52adbbeef47667d10181100c1eff262e3c874",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_RaceNight_001_030.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "7faa352504d354920a40656e20e20016e1e9a2a404cd28f64ef7c7a5b8252185",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_RaceNight_031_060.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "1e997e9c6a97258afccc30d2875e1eb53a53917f33b3ed11d54d4acf5ed6d686",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_RaceNight_061_090.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "a86b0a9d65f27de6697c419ecc9ca4ab89beed35de3070333081c0577523ce11",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_RaceNight_091_120.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "2758dadc06a1be6672aed79b6882306993795337ce2b5624625e322eb91bf039",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_RaceNight_121_150.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "2e8a5ca125e10f6fe123bba57b1c833570880a698fdba6c834e002658e50e5cb",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_RaceNight_151_180.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "693d0fc92c908437b5bbd0f7948879486736ae19f005274a9f2aace133e3f555",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_RaceNight_181_210.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        30,
+        1520,
+        2688
+      ],
+      "sha256": "f507fd9e1e35dabd1a2ef201668294f25d2118b1c74dc0c62d9258c14d5549af",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_RaceNight_211_239.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        29,
+        1520,
+        2688
+      ],
+      "sha256": "b103833d083b34b48fac44ae7ca5b630d1d8c847d8642d030e3042ae8a3c17fc",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_RaceNight_445_519.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        75,
+        1520,
+        2688
+      ],
+      "sha256": "5b941d51b4d005abd3bd196af11bfaba4df2c795480ff30e2dce1e8f069a5348",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_RaceNight_552_594.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        43,
+        1520,
+        2688
+      ],
+      "sha256": "f68ea5f4d66e0a080fc8fbf439a780afd208037d7a994193135343b7b9bb7f2f",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/sc465sl_motion_Twilight_440_482.h5",
+      "sensor": "sc465sl",
+      "shape": [
+        43,
+        1520,
+        2688
+      ],
+      "sha256": "fec543e519fe907ab7feaa3ffb998a019faa63a552ccccb049be566a4bbdaabb",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_001_030.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "c4f8c1d89b11243cdc30e15194a149c5505caeda3c567c06524cc637aacc9c37",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_031_060.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "574363bc3c0614571a38724263887595105c4c9e7983ab03a79d7db3e5933f8e",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_061_090.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "748fe3ec975730dcfb41f3f1a0bf9601d975389e45363e6316bb749206942a26",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_091_120.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "e9f466e890642b4d67050fa1ef4555b8fa29ada13eed35f8655dda0261d3f7f7",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_121_150.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "646282bc458dae441ca1bbbba8c8660318ea145eddf95b1cae8d827836700098",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_151_180.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "2116767bf25e14e644b3102dc8eaae5914511bb571be2aebb59d6e1fed7f4d47",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_181_210.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "2071cc16a1a39b9267e1befb2920e386918611bf6865d7205a8ad02256d076e1",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_211_240.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "df0ba3080296f8982ea46b2f2e7d9c9bcbd8aa30a7a6f3e4769ae8ddea2eda0e",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_241_270.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "8df29726a6364d78e99ce5c1387145cbb1da54a1a0cd9a48a2916f786458a0f6",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_271_300.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "df781239a438662f4e62104b1d7c3621f0171f7cf8f881dc95567e7b68f8bfd2",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_301_330.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "c2624e119d7298fcc52f1afcb8225d0d41b6b06e70196be93fd2b6fb08806676",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_331_360.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "f2613267f9368c6cec404bb4c75bd79e78d28d5a3ff7c5a49b63bef389d02193",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_361_390.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "3062acb304c9e430627a713afa340822173aa88132cdea1710728020a0c63e7f",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_391_420.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "f4e01cccc7adcdc6870671120fcd29b8278061d7ec11ddc1c60f4b74316c0fd7",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_421_450.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "c2254a812c7d22066f90f589c8f0ee0a42402ed3b369bea1feab9771bbb1781e",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_451_480.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "1fe2a9143414193fcb268636bf900133b3d2b7cd1c9846497da11120bd76e72c",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_481_510.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "d646e15f078d1138139f40b96bea46d4339190b5a4ad6e962ae94e82dd6170cf",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_511_540.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "14962f1856b4621c2cb7bb852b4486cda9cf1bedc428086919d75686c4ac1746",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_541_570.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "56454bcb79f2535750dd4668c01da2ae02a74f86de2edca55dd10047b1463410",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_HoneyBee_571_600.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "2c3c392485e01770b62e9906ffaeb64db4bba1d91f8d0382ed721b828de31cba",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_RaceNight_001_030.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "0ccc8f740b6a69215604abc73dc7be2c97f2ccf66443e1b6dc5a634c0ed84279",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_RaceNight_031_060.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "c644c967fd6879b4707e79b22bde2c417121c3107c27048bf895388fd5e25afc",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_RaceNight_061_090.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "dc0b82160a369dacd7fa6fbc672adf263bdafa5b23099dc0b4b8effdbe61487e",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_RaceNight_091_120.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "4837ed4079b51f130e9271458678ad5ef1194864d6b4780a25c5dd3ad008e5ee",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_RaceNight_121_150.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "d5e3046bedab03564600e0f6217106a444c3e273d022a19c8dce296b6a07ae36",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_RaceNight_151_180.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "1c4dc4fd217a48b54117c48334b4fe0952ba460104c60435e9aabc9477ab883e",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_RaceNight_181_210.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        30,
+        1080,
+        1920
+      ],
+      "sha256": "4ed9bf31f5cc6cdda5b0379030908077b7d739ad60a0b68bb7798605ee150bce",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_RaceNight_211_239.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        29,
+        1080,
+        1920
+      ],
+      "sha256": "919cc021c50c8786aa7050208c1656bf4ad52031ed37c3d619b5da4d9ca535b4",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_RaceNight_445_519.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        75,
+        1080,
+        1920
+      ],
+      "sha256": "0164d25ac1b22f43dd18213a3834dd400139145ebb586f3339497bfc4cf51aa1",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_RaceNight_552_594.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        43,
+        1080,
+        1920
+      ],
+      "sha256": "d7206bd6062bae95992aba35bfd44602a8685a2ac7ab347fc4b808b2b6a544a3",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/mis20s1_motion_Twilight_440_482.h5",
+      "sensor": "mis20s1",
+      "shape": [
+        43,
+        1080,
+        1920
+      ],
+      "sha256": "9a7c5b632e7a23c1224b3dc160f68747491c8922393a9de8f942ad5a0ce5bf07",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_001_030.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "646f979708c9d4214971195f6d9518d7d792921efdbc594e070f83eaef4e0ca1",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_031_060.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "3f07da91386ee2ceb7aedf1ea4c46c2dffdb3d5973c5928d0b6dfb3cb35fc550",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_061_090.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "3652c3116b7f073c20d8f3cf639c7c71202a5106f487798c9e683d3aa08924d7",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_091_120.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "04e4c85213734ddf41be0c698144bb6fa03bfeaa3a9b4964226865e3f89b755a",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_121_150.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "61a96c166322ac5ed4ee0ac2c26af69d2005ab4fc9c9b0510efbdbe97cb53ec4",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_151_180.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "6b742d06859655801f8ffd6a03641bf5444d3483adf073c2ec36798766bef940",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_181_210.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "645e141bfdbdaa644072c8fdae65a950b2a5c04b567e78bffa04d2ec28b61f11",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_211_240.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "fcbe8a5d8777891c4e2248c8d4c4c87d8c7803d1b2751eb5c4cad35a947fd363",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_241_270.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "dba857230a13047c8d53d13c8019fc51d245d4ff6f39018e6d27cf271a012be0",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_271_300.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "14e57dbab1989a5ad5fa51f2f9e3e00414454edf742a0ad0137bfb618ee38cd1",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_301_330.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "61c193d00aa39637af31134e93151db73e6b12c4eb3359a8eea668d01458224d",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_331_360.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "8f980da3db61057252bcb403ffd91bfc47d7f1b952dfae8ac3cd6e0f72e7dd2d",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_361_390.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "fb681dec4010b4c452d4848fc8bf2cdad6bec0dc5f5b57ccddf4d41d62389abe",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_391_420.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "285d0774a6f079d7f9e42696d244300ff4c15f0369110e3eb7aa070af8bf9e03",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_421_450.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "683f4c6d284e8702679e9fdb3d9e70c9fa1ca3d8c0b081b55f612556c18d67e5",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_451_480.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "b4ae6a7b2a4dcf5c5c1f18c0577b1a7b9a813461fb4208108d7e407c4e332deb",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_481_510.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "f9331ab3fd1e08ba769017fb96753b590b38a0ec83895d6b707153729f48fab4",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_511_540.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "bfb2616eb9a9a2d6a706bc49a3aa48f2460e94fd66de2f76184aeeabff071a7c",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_541_570.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "63bc41e133b2f7971b2b00f79392ef688eb3d1aff7415292123e1761160283ba",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_HoneyBee_571_600.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "55f40496d34461a63b05b993319333731393905f3696eba2f8a26a183cfe09df",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_RaceNight_001_030.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "d8f0a4a1ec09b813c95968ac9e7a1175e5ae9a6150622febc627cb7b18978754",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_RaceNight_031_060.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "baed2be6e20e0b5b83f970cbcedf0f5697177604d9bcb0b227db0c9e1cd3a810",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_RaceNight_061_090.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "1ed92f7e2bb14914184584a265eeddfd98c5ac2fda41b27dba1dedff07ca2f33",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_RaceNight_091_120.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "ecaa3fff0f395e2d311a430c4a6f28a7bb99549abdba170969940be06b51fc2c",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_RaceNight_121_150.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "7a09a480d9110d3cdfe3328584eccefd25edd324c12266b00bea0864b51ac5aa",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_RaceNight_151_180.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "98324621429383731eb0d17e25229c09291259d25f0f0ef1b4f7098ef6c6afd7",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_RaceNight_181_210.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        30,
+        1800,
+        3200
+      ],
+      "sha256": "cc4a94c2fde04b66cbf8f4066840d92328aa9a52f43c1f4f56f290717a8c0997",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_RaceNight_211_239.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        29,
+        1800,
+        3200
+      ],
+      "sha256": "ab4a0c48c1c080ff37f779e006e819df71fb5cbcee2bb83db392316e93db341c",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_RaceNight_445_519.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        75,
+        1800,
+        3200
+      ],
+      "sha256": "7fa09a6aadd5a09f9105d00312a32a9ef69269d9a53379c16028e6bf64f446e6",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_RaceNight_552_594.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        43,
+        1800,
+        3200
+      ],
+      "sha256": "341e030ae25a9c3c3e160f7df9eca03816128645c0761873b81c9ecb64cf7898",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    },
+    {
+      "path": "/home/zihancao/Data/motion_modeled/staticmerge_20261103/packages/added_sensors_20261106/sc635hai_motion_Twilight_440_482.h5",
+      "sensor": "sc635hai",
+      "shape": [
+        43,
+        1800,
+        3200
+      ],
+      "sha256": "399b664aaa341776d25845f29d9f35af59de1b27781ec49de385bd13fcc77f33",
+      "training_group": "motion",
+      "legacy_metadata_role": "motion"
+    }
+  ],
+  "all_204_hdf5_rehashed_equal_prior_formal": true,
+  "prior_real_train_files_size_mtime_unchanged": 8259,
+  "full_real_reader_files_inventoried": 10809,
+  "real_metadata_sha_unchanged": true,
+  "real_raw_bytes_fully_rehashed": false
+}

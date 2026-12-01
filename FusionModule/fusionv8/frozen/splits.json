@@ -1,0 +1,120 @@
+{
+  "notes": [
+    "CityAlley is explicitly user-authorized quasi-static, not strictly static.",
+    "80/10/10 target applied to whole source segments; all sensor versions stay together.",
+    "Motion 51 segments round to 41/5/5; packages 132/16/16 (80.49/9.76/9.76 percent).",
+    "Slices of the same source video are not independent source-video tests."
+  ],
+  "real": {
+    "train": [
+      "mis20s1/1000x/scene1",
+      "mis20s1/10x/scene1",
+      "mis20s1/128x/scene1",
+      "mis20s1/128x/scene2",
+      "mis20s1/1500x/scene1",
+      "mis20s1/313x/scene1",
+      "mis20s1/512x/scene1",
+      "mis20s1/632x/scene1",
+      "mis20s1/64x/scene1",
+      "sc450ai/1435x/scene1",
+      "sc465sl/2000x/scene1",
+      "sc465sl/256x/scene1",
+      "sc635hai/131x/scene1",
+      "sc635hai/16x/scene1"
+    ],
+    "validation": [
+      "mis20s1/1000x/scene2"
+    ],
+    "test": [
+      "mis20s1/645x/scene1",
+      "sc450ai/804x/scene1"
+    ]
+  },
+  "synthetic": {
+    "train": [
+      "CityAlley_001_030",
+      "CityAlley_031_060",
+      "CityAlley_061_090",
+      "CityAlley_091_120",
+      "CityAlley_121_150",
+      "CityAlley_151_180",
+      "CityAlley_181_210",
+      "CityAlley_211_240",
+      "CityAlley_241_270",
+      "CityAlley_271_300",
+      "CityAlley_301_330",
+      "CityAlley_331_360",
+      "CityAlley_361_390",
+      "CityAlley_391_420",
+      "CityAlley_421_450",
+      "CityAlley_451_480"
+    ],
+    "validation": [
+      "CityAlley_481_510",
+      "CityAlley_511_540"
+    ],
+    "test": [
+      "CityAlley_541_570",
+      "CityAlley_571_600"
+    ]
+  },
+  "synthetic_motion": {
+    "train": [
+      "HoneyBee_001_030",
+      "HoneyBee_031_060",
+      "HoneyBee_061_090",
+      "HoneyBee_091_120",
+      "HoneyBee_121_150",
+      "HoneyBee_151_180",
+      "HoneyBee_181_210",
+      "HoneyBee_211_240",
+      "HoneyBee_241_270",
+      "HoneyBee_271_300",
+      "HoneyBee_301_330",
+      "HoneyBee_331_360",
+      "HoneyBee_361_390",
+      "HoneyBee_391_420",
+      "HoneyBee_421_450",
+      "HoneyBee_451_480",
+      "RaceNight_001_030",
+      "RaceNight_031_060",
+      "RaceNight_061_090",
+      "RaceNight_091_120",
+      "RaceNight_121_150",
+      "RaceNight_151_180",
+      "RaceNight_445_519",
+      "RaceNight_520_549",
+      "RaceNight_552_594",
+      "Twilight_001_030",
+      "Twilight_031_060",
+      "Twilight_061_090",
+      "Twilight_091_120",
+      "Twilight_121_150",
+      "Twilight_151_180",
+      "Twilight_181_210",
+      "Twilight_211_240",
+      "Twilight_241_270",
+      "Twilight_271_300",
+      "Twilight_301_330",
+      "Twilight_331_360",
+      "Twilight_361_390",
+      "Twilight_391_420",
+      "Twilight_421_439",
+      "Twilight_440_482"
+    ],
+    "validation": [
+      "HoneyBee_481_510",
+      "HoneyBee_511_540",
+      "RaceNight_181_210",
+      "Twilight_483_512",
+      "Twilight_513_542"
+    ],
+    "test": [
+      "HoneyBee_541_570",
+      "HoneyBee_571_600",
+      "RaceNight_211_239",
+      "Twilight_543_572",
+      "Twilight_573_600"
+    ]
+  }
+}

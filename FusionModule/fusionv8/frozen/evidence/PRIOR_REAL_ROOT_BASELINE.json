@@ -1,0 +1,91 @@
+{
+  "files": {
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/mis20s1/1000x/scene1/scene.json": {
+      "mtime_ns": 1793202353799244835,
+      "sha256": "f21748785c5d8666bd5e37a0f576a486a7165dd46593dc34d982f342eda5af80",
+      "size": 2755
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/mis20s1/1000x/scene2/scene.json": {
+      "mtime_ns": 1793202358165356342,
+      "sha256": "a660d4a0dfe44c539baee6a6421e6dd54f1918c442df87005dc76aa1595e1084",
+      "size": 2765
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/mis20s1/10x/scene1/scene.json": {
+      "mtime_ns": 1793202343752988551,
+      "sha256": "788ffe020fe6518896c0db1f9612eedf94baa52598f1a9847a72b4f950f8ba7e",
+      "size": 2743
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/mis20s1/128x/scene1/scene.json": {
+      "mtime_ns": 1793202347412081847,
+      "sha256": "9a9e3338d31ee33194456c70ff374fbd336905c7e88e4f7aac0a91330dace558",
+      "size": 2751
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/mis20s1/128x/scene2/scene.json": {
+      "mtime_ns": 1793202356871323286,
+      "sha256": "890597020daa6da7a0b361e95225725661d2f32a1840140fe3cbcc567342e56a",
+      "size": 2761
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/mis20s1/1500x/scene1/scene.json": {
+      "mtime_ns": 1793202359799398098,
+      "sha256": "25f7752b9ab4756d93289b5da35e17209e559a970b9b549d356e8653e0dc3a66",
+      "size": 2767
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/mis20s1/313x/scene1/scene.json": {
+      "mtime_ns": 1793202352265205678,
+      "sha256": "9c635d171e42fdb35b76c2456b6677c23b3c72c469f937cd3322d393932c06f8",
+      "size": 2754
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/mis20s1/512x/scene1/scene.json": {
+      "mtime_ns": 1793202355336284079,
+      "sha256": "ff9cce9912016e2f13ff47840460bfc7aedeacef7198800f79a82dfac5f92aef",
+      "size": 2761
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/mis20s1/632x/scene1/scene.json": {
+      "mtime_ns": 1793202349193127281,
+      "sha256": "fd21ef24d7237cf4d7e9f1e2aebd29059e71dc1365614e97360e2aa5842e16fc",
+      "size": 2751
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/mis20s1/645x/scene1/scene.json": {
+      "mtime_ns": 1793202350729166476,
+      "sha256": "17e4c76e9a58a833edb70c1feb0d25621cca5255390870bcfdf3a5441fabcd1c",
+      "size": 2751
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/mis20s1/64x/scene1/scene.json": {
+      "mtime_ns": 1793202345505033217,
+      "sha256": "2a5b356f8e290388a8e52e35b925dbc0ea502f5f969a8d778c27cc7a33e66a6d",
+      "size": 2745
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/sc450ai/1435x/scene1/scene.json": {
+      "mtime_ns": 1793202342324952153,
+      "sha256": "75d00638c61bcccb44f498235b08ff62506122cd3e64972fe77938eeab5fbd45",
+      "size": 2680
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/sc450ai/804x/scene1/scene.json": {
+      "mtime_ns": 1793202340826913982,
+      "sha256": "2edf71527c00ea6bf344b447342aa3e91467ddd489bc73ce211cd5011b9da2a1",
+      "size": 2275
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/sc465sl/2000x/scene1/scene.json": {
+      "mtime_ns": 1793202368099610339,
+      "sha256": "b2daacda3c3ef718e33d17396d7e4522c2ca700c0dff4964d59b6a85cd3c390b",
+      "size": 121870
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/sc465sl/256x/scene1/scene.json": {
+      "mtime_ns": 1793202366253563111,
+      "sha256": "97bf8a4b49a2eabb7c1eb6b801e89f0c794b719093b4d0e9b4ffc2af897dd38e",
+      "size": 121844
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/sc635hai/131x/scene1/scene.json": {
+      "mtime_ns": 1793202362238460435,
+      "sha256": "83c46da9c4f1f4a2dba348a7bcee71391f48817070df7c32da7ef970c3ed5e48",
+      "size": 63501
+    },
+    "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one/sc635hai/16x/scene1/scene.json": {
+      "mtime_ns": 1793202364244511726,
+      "sha256": "bd5e3790a29e959fc8b5f7a94f621009d26f11625f3cc1d829b6be83aeef0bcb",
+      "size": 83099
+    }
+  },
+  "root": "/home/zihancao/Data/baidu-downloads/6042372088_/processed_just_one",
+  "scene_count": 17
+}
