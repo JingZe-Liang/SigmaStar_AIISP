@@ -1,0 +1,18 @@
+{
+  "schema": "portable_model_runtime_lock_v1",
+  "package_sha256": {
+    "model/STaR_RAW_arch.py": "a7e3d2d1211686c7d5fafbd94d6ea4e562049f181e0af196f2d9284b7cf7a498",
+    "model/__init__.py": "63fd31e2fea4558b45d3509ad94d58542267723d461750e0386a61392ca7b401",
+    "runtime/__init__.py": "1f37a1a57036d68b4f69e57ee491574f43f47bb9d9fe71a80ce9cb242518b877",
+    "runtime/company_phase4_padding.py": "1700faf93175897b5d057fa4d4bd5f08bf1358666c8e8fcde65a2282af987af4",
+    "runtime/fast_fullframe_context.py": "94e34282e7cd260522e0a56d098d23d4e078a3c624a423cf46710b0648e8d883",
+    "runtime/fast_fullframe_gpu_v2.py": "475a45d26310a2824dd11cc27f344be44a026eef7165bffee0692ee1ef56d9eb",
+    "runtime/fast_fullframe_gpu_v3.py": "22129478b90bd73c2c6cfeeff823c643c2d75a54c41a7dad60a6ebde77162f81",
+    "runtime/fullframe_attention.py": "b7b57b71a0c6824441b7390e0f2ed37318b15a0d2731c969a777fef5f1ab17d9",
+    "runtime/fullframe_offload.py": "057492c09df694b955dcd7363d8e38de3e0149bab66e76df3be8efc107b896d1",
+    "runtime/fullframe_phase4.py": "3363f16912f70959054df3a5a50346a5a6dd61d727888692db7d10cf44b90d7d",
+    "runtime/inference.py": "9702778d78914a39d0de183a473540ac6d11dab3992bc4c623c84a5c7a236e3a",
+    "runtime/algorithm.json": "e5156d928eef01985dcc71c65495802bde5bce28b3530890eaa572912ad5054a",
+    "model_loader.py": "207a0f2702a67b731217bfc3dac62d32e3d780b568cac8695c8fed00c0172c06"
+  }
+}

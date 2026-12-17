@@ -1,0 +1,17 @@
+{
+  "algorithm": "SHA256",
+  "note": "This manifest excludes itself. ZIP hash is in the external PACKAGE_VERIFICATION.json.",
+  "files": {
+    "configs/delivered_17scenes.json": "dc1b145b4a743d8a16c214c9f83d60b97b9bea57480376ce199df93965b7606a",
+    "configs/new_scene_template.json": "4b85a62bd4839a7ab7a3fa5c89afe34caf70f32a6d829991bde4bfc2a879a15e",
+    "isp_cli.py": "552dea0791f4a265123d475fca9086ac9b9531d6b982858d688470fe9d1c9385",
+    "isp_core.py": "34c137db5bdeb4b5719a51a8d7dd94ac3f8757dbca19f1144d1bbc68eacc3470",
+    "NOTICE.txt": "5b56c9b1ba87d335fcf3c314d18ecc63f52e7faa02d6badb36734cc4f5bd05aa",
+    "PROVENANCE.json": "20cca91e6a786d7e70f9a45e054eeb24c1897420b7cdde45be83b0d7c296bce0",
+    "README_zh.md": "90a74c200f5de179e79da8c523398430831786a97a20a515fe29466464d2a047",
+    "requirements-reproduce.txt": "f92b0a1062542bb78b827e6306d00aa8983824f9ca8190aa805bdfdce80255f6",
+    "requirements.txt": "046d50c036a8457655d1c4b67c443ab0846acfa45f1275b67463195341a827cb",
+    "selftest.py": "74794e9b8da399c043cd510df0d4ade6a4fc0b2957b59d1288e891eaae1d8d97",
+    "VALIDATION.json": "03dcc5028e1ca5d14fe81bc3abd07f02adcedf6867f6c0e0bc1452116c772f78"
+  }
+}

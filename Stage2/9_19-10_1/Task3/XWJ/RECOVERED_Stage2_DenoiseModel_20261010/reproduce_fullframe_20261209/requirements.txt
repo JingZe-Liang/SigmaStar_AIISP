@@ -1,0 +1,9 @@
+# Matched to the observed Linux/Python 3.12 production environment.
+# Install the torch/torchvision CUDA pair from the PyTorch cu124 index first.
+torch==2.5.1
+torchvision==0.20.1
+einops==0.8.2
+numpy==2.0.0
+opencv-python-headless==4.13.0.92
+setuptools==69.5.1
+pytest==9.0.2

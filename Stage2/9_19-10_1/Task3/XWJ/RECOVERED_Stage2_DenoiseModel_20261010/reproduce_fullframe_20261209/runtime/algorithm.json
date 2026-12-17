@@ -1,0 +1,75 @@
+{
+  "id": "company_fullframe_phase4_v1",
+  "execution_variant": "resident_fp32_native_windows_v3",
+  "external_spatial_tiling": false,
+  "packed_phase_order_yx": [
+    [
+      0,
+      0
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      6,
+      6
+    ]
+  ],
+  "phase_padding": {
+    "top_left": "8+phase",
+    "bottom_right": "8-phase",
+    "mode": "reflect_per_CFA_channel"
+  },
+  "unaltered_native_attention": true,
+  "phase_fusion": "ascending phase, unclamped FP32 multiplied by0.25 then added",
+  "bottom_right_alignment": "reflect packed H/W to multiple8, crop after four phases",
+  "window_batch": 128,
+  "row_batch": 65536,
+  "cpu_skips": true,
+  "cuda_memory_limit_gib": 21,
+  "autocast": false,
+  "matmul_tf32": false,
+  "cudnn_tf32": true,
+  "cudnn_benchmark": false,
+  "temporal": {
+    "window": 8,
+    "source_step": 1,
+    "stride": 4,
+    "weights": [
+      1,
+      2,
+      3,
+      4,
+      4,
+      3,
+      2,
+      1
+    ]
+  },
+  "quantization": "Clip once after spatial and temporal fusion, denormalize per-CFA black, numpy round, left-shift native RAW",
+  "checkpoint": {
+    "arm": "B_motion_balanced",
+    "step": 500,
+    "state": "ema",
+    "sha256": "7167824da763d5f48bdceb22afaf39c67c0c44c5bbeee83bf1d34411c3a445b6"
+  },
+  "execution_variants": {
+    "resident_v3": {
+      "cuda_memory_limit_gib": 21,
+      "host_memory_min_gib": 8,
+      "original_scene_count": 18
+    },
+    "reference_offload": {
+      "cuda_memory_limit_gib": 4,
+      "host_memory_before_phase_min_gib": 38,
+      "host_memory_during_phase_min_gib": 8,
+      "original_scene_count": 1,
+      "original_scene_id": "04__mis20s1__darkroom__iso_064588__capture"
+    }
+  }
+}

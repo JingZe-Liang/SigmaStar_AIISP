@@ -1,0 +1,38 @@
+{
+  "scope": "CPU model/runtime export validation only",
+  "checkpoint_sha256": "7167824da763d5f48bdceb22afaf39c67c0c44c5bbeee83bf1d34411c3a445b6",
+  "strict_ema_load": true,
+  "ema_state_sha256": "c099ef8f4439b6261e54a11f3400796b5e1ad0bf7d5dac45cccf55be18b89513",
+  "state_items": 1265,
+  "parameter_count": 7505716,
+  "architecture_byte_identical": true,
+  "constructor_return_ast_identical": true,
+  "phase_infer_function_ast_identical": true,
+  "portable_runtime_lock_valid": true,
+  "torch_version": "2.5.1+cu124",
+  "torchvision_version": "0.20.1+cu124",
+  "cuda_initialized": false,
+  "pytest": {
+    "command": "python -m pytest -p no:cacheprovider src/tests/test_runtime_model.py -q",
+    "passed": 9,
+    "duration_seconds": 31.67,
+    "warnings": 3,
+    "warning_source": "Unmodified architecture torch.meshgrid/checkpoint API deprecations"
+  },
+  "full_architecture_native_vs_v3_cpu_probe": {
+    "input_shape": [
+      1,
+      8,
+      4,
+      64,
+      64
+    ],
+    "window_batch": 7,
+    "row_batch": 257,
+    "max_abs_error": 1.1920928955078125e-06,
+    "mean_abs_error": 2.090135637899948e-07,
+    "restore_checked_by_pytest": true,
+    "model_state": "Random initialization for scheduler arithmetic contract; real EMA checkpoint strict load was verified separately"
+  },
+  "cuda_full_resolution_validation": "See separate root integration validation; not part of this CPU report"
+}

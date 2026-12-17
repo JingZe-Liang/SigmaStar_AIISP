@@ -1,0 +1,5 @@
+# Preserve source bytes: the runtime and original ISP verify SHA256 on disk.
+* -text
+# Retain the delivered ISP's original CRLF files and archived padding source.
+isp/** whitespace=cr-at-eol
+runtime/company_phase4_padding.py whitespace=-blank-at-eof

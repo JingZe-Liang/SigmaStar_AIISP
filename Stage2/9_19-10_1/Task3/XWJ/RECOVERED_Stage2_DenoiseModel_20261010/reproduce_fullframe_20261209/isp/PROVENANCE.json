@@ -1,0 +1,55 @@
+{
+  "source_files": {
+    "traditional_pipeline": {
+      "source_basename": "pipeline.py",
+      "sha256": "005e42d20c49b2ce6c1428b4e295c03c52a69c5d7ca63985a6ec885ba414a705"
+    },
+    "actual_local_render": {
+      "source_basename": "local_core.py",
+      "sha256": "0377211de674201c9a4e498669a8f68c262e6a90d5f7674d1552b50df89966da"
+    },
+    "exposure_fitter": {
+      "source_basename": "worker.py",
+      "sha256": "d39b5d59fcff06e21073983873f9dc30c5a595726faa71be2d8dec63024ac0dd"
+    },
+    "delivered_manifest": {
+      "source_basename": "DELIVERY_MANIFEST.json",
+      "sha256": "f157cb89188ac22f75283da92969dd3d61bbf9d1251ece73e2d1ced84dc89a80"
+    }
+  },
+  "matrix65": [
+    [
+      0.7675600051879883,
+      0.46487998962402344,
+      -0.23243999481201172
+    ],
+    [
+      0.09256000071763992,
+      0.8148800134658813,
+      0.09256000071763992
+    ],
+    [
+      -0.23243999481201172,
+      0.46487998962402344,
+      0.7675600051879883
+    ]
+  ],
+  "fine_luminance_power": 0.8,
+  "source_runtime": {
+    "torch": "2.5.1",
+    "numpy": "2.0.1",
+    "cv2": "5.0.0",
+    "cuda": "12.1"
+  },
+  "retained_source_functions": [
+    "demosaic_edge_aware",
+    "gamma_srgb",
+    "to_uint8",
+    "render",
+    "fit_scene"
+  ],
+  "standalone_dependencies": [
+    "numpy",
+    "opencv-python"
+  ]
+}

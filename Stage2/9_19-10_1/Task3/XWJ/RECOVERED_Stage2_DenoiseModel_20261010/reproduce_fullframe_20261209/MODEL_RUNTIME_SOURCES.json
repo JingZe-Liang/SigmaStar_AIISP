@@ -1,0 +1,88 @@
+{
+  "schema": "model_runtime_export_v1",
+  "checkpoint_sha256": "7167824da763d5f48bdceb22afaf39c67c0c44c5bbeee83bf1d34411c3a445b6",
+  "ema_state_sha256": "c099ef8f4439b6261e54a11f3400796b5e1ad0bf7d5dac45cccf55be18b89513",
+  "files": [
+    {
+      "exported_path": "model/STaR_RAW_arch.py",
+      "source_path": "recovered/src/raw_fusion/finetune/STaR_RAW_arch.py",
+      "source_sha256": "a7e3d2d1211686c7d5fafbd94d6ea4e562049f181e0af196f2d9284b7cf7a498",
+      "exported_sha256": "a7e3d2d1211686c7d5fafbd94d6ea4e562049f181e0af196f2d9284b7cf7a498",
+      "byte_identical": true,
+      "changes": "none"
+    },
+    {
+      "exported_path": "runtime/fullframe_phase4.py",
+      "source_path": "outputs/final_fullframe_inference_20261208/fullframe_phase4.py",
+      "source_sha256": "a6fc49ce888676464d298e7435bcdb108508a69ac0a24d3e96b755868cc7b8ea",
+      "exported_sha256": "3363f16912f70959054df3a5a50346a5a6dd61d727888692db7d10cf44b90d7d",
+      "byte_identical": false,
+      "changes": "Relative package paths, portable lock verification, unique import-cache namespace only; infer arithmetic unchanged"
+    },
+    {
+      "exported_path": "runtime/fullframe_attention.py",
+      "source_path": "outputs/final_fullframe_inference_20261208/runtime/fullframe_attention.py",
+      "source_sha256": "b7b57b71a0c6824441b7390e0f2ed37318b15a0d2731c969a777fef5f1ab17d9",
+      "exported_sha256": "b7b57b71a0c6824441b7390e0f2ed37318b15a0d2731c969a777fef5f1ab17d9",
+      "byte_identical": true,
+      "changes": "none"
+    },
+    {
+      "exported_path": "runtime/fullframe_offload.py",
+      "source_path": "outputs/final_fullframe_inference_20261208/runtime/fullframe_offload.py",
+      "source_sha256": "057492c09df694b955dcd7363d8e38de3e0149bab66e76df3be8efc107b896d1",
+      "exported_sha256": "057492c09df694b955dcd7363d8e38de3e0149bab66e76df3be8efc107b896d1",
+      "byte_identical": true,
+      "changes": "none"
+    },
+    {
+      "exported_path": "runtime/fast_fullframe_gpu_v3.py",
+      "source_path": "work/fast_fullframe_gpu_v3.py",
+      "source_sha256": "6420077685726ee9dec68e16adfce19fda340434b0d575099cdb4d9645b8972d",
+      "exported_sha256": "22129478b90bd73c2c6cfeeff823c643c2d75a54c41a7dad60a6ebde77162f81",
+      "byte_identical": false,
+      "changes": "Expected V2 SHA256 refreshed for relative-path-only V2 relocation; release-specific import-cache namespace"
+    },
+    {
+      "exported_path": "runtime/fast_fullframe_gpu_v2.py",
+      "source_path": "work/fast_fullframe_gpu_v2.py",
+      "source_sha256": "8dc94747750dca25a15951fe2bcd4af84fcf9dcf7b0691ccc40428347481484b",
+      "exported_sha256": "475a45d26310a2824dd11cc27f344be44a026eef7165bffee0692ee1ef56d9eb",
+      "byte_identical": false,
+      "changes": "FROZEN path made relative and import-cache namespace made release-specific only"
+    },
+    {
+      "exported_path": "runtime/fast_fullframe_context.py",
+      "source_path": "work/fast_fullframe_context.py",
+      "source_sha256": "94e34282e7cd260522e0a56d098d23d4e078a3c624a423cf46710b0648e8d883",
+      "exported_sha256": "94e34282e7cd260522e0a56d098d23d4e078a3c624a423cf46710b0648e8d883",
+      "byte_identical": true,
+      "changes": "none"
+    },
+    {
+      "exported_path": "runtime/company_phase4_padding.py",
+      "source_path": "work/company_phase4_padding.py",
+      "source_sha256": "1700faf93175897b5d057fa4d4bd5f08bf1358666c8e8fcde65a2282af987af4",
+      "exported_sha256": "1700faf93175897b5d057fa4d4bd5f08bf1358666c8e8fcde65a2282af987af4",
+      "byte_identical": true,
+      "changes": "none"
+    }
+  ],
+  "model_constructor_source": "recovered/src/raw_fusion/finetune/a3.py:build_rvideformer",
+  "new_adapters": [
+    "model_loader.py",
+    "runtime/inference.py"
+  ],
+  "observed_environment": {
+    "torch": "2.5.1",
+    "torchvision": "0.20.1",
+    "einops": "0.8.2",
+    "numpy": "2.0.0",
+    "opencv-python-headless": "4.13.0.92",
+    "pytest": "9.0.2",
+    "setuptools": "69.5.1",
+    "torch_build": "2.5.1+cu124"
+  },
+  "python": "3.12",
+  "historical_code_style": "Vendored source files retain their original annotations and comments."
+}

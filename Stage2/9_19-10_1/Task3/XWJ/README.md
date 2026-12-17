@@ -1,4 +1,8 @@
-# XWJ 模型权重
+# XWJ 模型、权重与全图推理
+
+## 模型代码与完整复现入口
+
+[reproduce_fullframe_20261209](RECOVERED_Stage2_DenoiseModel_20261010/reproduce_fullframe_20261209/) 包含对应模型结构、可迁移的全图多帧推理脚本、19 场景参数、原版 ISP、依赖和使用方法。拼接网格纹采用的最终四相位全图平均方案及历史对照见 [网格纹处理说明](RECOVERED_Stage2_DenoiseModel_20261010/reproduce_fullframe_20261209/docs/GRID_ARTIFACTS.md)。
 
 ## 全图推理权重（2026-12-09）
 

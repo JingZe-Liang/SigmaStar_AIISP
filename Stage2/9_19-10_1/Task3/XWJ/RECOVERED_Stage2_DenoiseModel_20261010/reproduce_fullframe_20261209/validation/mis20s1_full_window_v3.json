@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "scene_id": "04__mis20s1__darkroom__iso_064588__capture",
+  "source_frame_indices": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "native_raw_wh": [
+    1920,
+    1080
+  ],
+  "checkpoint_sha256": "7167824da763d5f48bdceb22afaf39c67c0c44c5bbeee83bf1d34411c3a445b6",
+  "checkpoint_state": "ema",
+  "normalized_input_sha256": "461e19c82fcf678d6906922357e00d44d36479fabebb2fbe7c417611b9162970",
+  "engine": "resident_v3",
+  "phases": [
+    0,
+    2,
+    4,
+    6
+  ],
+  "external_spatial_tiling": false,
+  "seconds": 85.181138291955,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.0.0",
+  "reference_prediction_sha256": "90dcb8e030cc98568712cb2564f578499635fc595fed48a93e29699de280f63e",
+  "prediction_sha256": "90dcb8e030cc98568712cb2564f578499635fc595fed48a93e29699de280f63e",
+  "exact_float32": true,
+  "max_abs_12bit_dn": 0.0,
+  "mean_abs_12bit_dn": 0.0,
+  "thresholds": {
+    "max_abs_12bit_dn": 0.5,
+    "mean_abs_12bit_dn": 0.01
+  },
+  "raw_quantization_and_isp_tested": false,
+  "prediction_digest_definition": "C-order float32 array bytes, excluding the .npy file header"
+}

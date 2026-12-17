@@ -1,0 +1,640 @@
+{
+  "status": "passed",
+  "validation_date": "2026-12-07",
+  "runtime": {
+    "python": "3.10.20 | packaged by Anaconda, Inc. | (main, Mar 11 2026, 17:42:35) [MSC v.1942 64 bit (AMD64)]",
+    "numpy": "2.0.1",
+    "opencv": "5.0.0"
+  },
+  "exact_reproduction": {
+    "scenes": 17,
+    "sensors": 4,
+    "frames_per_scene": 2,
+    "roles": [
+      "orginal",
+      "fused"
+    ],
+    "PNG_checked": 68,
+    "all_pixel_equal": true,
+    "max_channel_error": 0,
+    "details": [
+      {
+        "scene": "mis20s1/1000x/scene1",
+        "frame": 40,
+        "role": "orginal",
+        "RGB_mean": 100.79591274434156,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/1000x/scene1",
+        "frame": 40,
+        "role": "fused",
+        "RGB_mean": 101.28441679526749,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/1000x/scene1",
+        "frame": 159,
+        "role": "orginal",
+        "RGB_mean": 99.28859664351852,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/1000x/scene1",
+        "frame": 159,
+        "role": "fused",
+        "RGB_mean": 100.57742541152264,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/1000x/scene2",
+        "frame": 40,
+        "role": "orginal",
+        "RGB_mean": 100.00184220679013,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/1000x/scene2",
+        "frame": 40,
+        "role": "fused",
+        "RGB_mean": 101.03655140817901,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/1000x/scene2",
+        "frame": 159,
+        "role": "orginal",
+        "RGB_mean": 100.13200794110082,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/1000x/scene2",
+        "frame": 159,
+        "role": "fused",
+        "RGB_mean": 101.16518309542181,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/10x/scene1",
+        "frame": 40,
+        "role": "orginal",
+        "RGB_mean": 99.93681648662552,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/10x/scene1",
+        "frame": 40,
+        "role": "fused",
+        "RGB_mean": 99.7154513888889,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/10x/scene1",
+        "frame": 159,
+        "role": "orginal",
+        "RGB_mean": 100.60414142875514,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/10x/scene1",
+        "frame": 159,
+        "role": "fused",
+        "RGB_mean": 100.37672260802469,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/128x/scene1",
+        "frame": 40,
+        "role": "orginal",
+        "RGB_mean": 100.99904562114197,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/128x/scene1",
+        "frame": 40,
+        "role": "fused",
+        "RGB_mean": 101.83722945601852,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/128x/scene1",
+        "frame": 159,
+        "role": "orginal",
+        "RGB_mean": 100.36103587962963,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/128x/scene1",
+        "frame": 159,
+        "role": "fused",
+        "RGB_mean": 101.18338027263374,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/128x/scene2",
+        "frame": 40,
+        "role": "orginal",
+        "RGB_mean": 99.40045685442387,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/128x/scene2",
+        "frame": 40,
+        "role": "fused",
+        "RGB_mean": 100.26522360468107,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/128x/scene2",
+        "frame": 159,
+        "role": "orginal",
+        "RGB_mean": 99.28771765689301,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/128x/scene2",
+        "frame": 159,
+        "role": "fused",
+        "RGB_mean": 100.18852527006173,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/1500x/scene1",
+        "frame": 37,
+        "role": "orginal",
+        "RGB_mean": 99.65107462062757,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/1500x/scene1",
+        "frame": 37,
+        "role": "fused",
+        "RGB_mean": 99.56187355324074,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/1500x/scene1",
+        "frame": 156,
+        "role": "orginal",
+        "RGB_mean": 99.77496463477367,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/1500x/scene1",
+        "frame": 156,
+        "role": "fused",
+        "RGB_mean": 99.82120852623457,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/313x/scene1",
+        "frame": 90,
+        "role": "orginal",
+        "RGB_mean": 100.21649803883744,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/313x/scene1",
+        "frame": 90,
+        "role": "fused",
+        "RGB_mean": 101.1166824202675,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/313x/scene1",
+        "frame": 209,
+        "role": "orginal",
+        "RGB_mean": 100.02895720807614,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/313x/scene1",
+        "frame": 209,
+        "role": "fused",
+        "RGB_mean": 100.90969344778807,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/512x/scene1",
+        "frame": 39,
+        "role": "orginal",
+        "RGB_mean": 99.8231383423354,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/512x/scene1",
+        "frame": 39,
+        "role": "fused",
+        "RGB_mean": 100.99789769804526,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/512x/scene1",
+        "frame": 158,
+        "role": "orginal",
+        "RGB_mean": 99.7759056712963,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/512x/scene1",
+        "frame": 158,
+        "role": "fused",
+        "RGB_mean": 101.02125353652264,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/632x/scene1",
+        "frame": 40,
+        "role": "orginal",
+        "RGB_mean": 100.23060249485597,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/632x/scene1",
+        "frame": 40,
+        "role": "fused",
+        "RGB_mean": 101.72175797325103,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/632x/scene1",
+        "frame": 159,
+        "role": "orginal",
+        "RGB_mean": 99.83417872299383,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/632x/scene1",
+        "frame": 159,
+        "role": "fused",
+        "RGB_mean": 101.0449537037037,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/645x/scene1",
+        "frame": 40,
+        "role": "orginal",
+        "RGB_mean": 100.20915702160494,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/645x/scene1",
+        "frame": 40,
+        "role": "fused",
+        "RGB_mean": 101.31850083590535,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/645x/scene1",
+        "frame": 159,
+        "role": "orginal",
+        "RGB_mean": 100.97988699202675,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/645x/scene1",
+        "frame": 159,
+        "role": "fused",
+        "RGB_mean": 102.10785317001029,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/64x/scene1",
+        "frame": 40,
+        "role": "orginal",
+        "RGB_mean": 100.39662229938271,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/64x/scene1",
+        "frame": 40,
+        "role": "fused",
+        "RGB_mean": 100.72693978266462,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/64x/scene1",
+        "frame": 159,
+        "role": "orginal",
+        "RGB_mean": 100.38882748199589,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "mis20s1/64x/scene1",
+        "frame": 159,
+        "role": "fused",
+        "RGB_mean": 100.72080777391976,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc450ai/1435x/scene1",
+        "frame": 45,
+        "role": "orginal",
+        "RGB_mean": 99.35561747793965,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc450ai/1435x/scene1",
+        "frame": 45,
+        "role": "fused",
+        "RGB_mean": 106.57477955957603,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc450ai/1435x/scene1",
+        "frame": 164,
+        "role": "orginal",
+        "RGB_mean": 100.98535425477758,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc450ai/1435x/scene1",
+        "frame": 164,
+        "role": "fused",
+        "RGB_mean": 108.34701352991854,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc450ai/804x/scene1",
+        "frame": 15,
+        "role": "orginal",
+        "RGB_mean": 101.0319505632571,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc450ai/804x/scene1",
+        "frame": 15,
+        "role": "fused",
+        "RGB_mean": 105.99319791993004,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc450ai/804x/scene1",
+        "frame": 134,
+        "role": "orginal",
+        "RGB_mean": 97.17930511500104,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc450ai/804x/scene1",
+        "frame": 134,
+        "role": "fused",
+        "RGB_mean": 104.05647264319653,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc465sl/2000x/scene1",
+        "frame": 90,
+        "role": "orginal",
+        "RGB_mean": 99.10008409288194,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc465sl/2000x/scene1",
+        "frame": 90,
+        "role": "fused",
+        "RGB_mean": 103.31470287181713,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc465sl/2000x/scene1",
+        "frame": 209,
+        "role": "orginal",
+        "RGB_mean": 99.7190040870949,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc465sl/2000x/scene1",
+        "frame": 209,
+        "role": "fused",
+        "RGB_mean": 103.73678819444444,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc465sl/256x/scene1",
+        "frame": 90,
+        "role": "orginal",
+        "RGB_mean": 99.06723135489004,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc465sl/256x/scene1",
+        "frame": 90,
+        "role": "fused",
+        "RGB_mean": 102.73512776692708,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc465sl/256x/scene1",
+        "frame": 209,
+        "role": "orginal",
+        "RGB_mean": 98.8819957139757,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc465sl/256x/scene1",
+        "frame": 209,
+        "role": "fused",
+        "RGB_mean": 102.51621790002893,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc635hai/131x/scene1",
+        "frame": 15,
+        "role": "orginal",
+        "RGB_mean": 100.20262372685185,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc635hai/131x/scene1",
+        "frame": 15,
+        "role": "fused",
+        "RGB_mean": 100.97578408564814,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc635hai/131x/scene1",
+        "frame": 134,
+        "role": "orginal",
+        "RGB_mean": 100.14209623842592,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc635hai/131x/scene1",
+        "frame": 134,
+        "role": "fused",
+        "RGB_mean": 100.89710520833333,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc635hai/16x/scene1",
+        "frame": 40,
+        "role": "orginal",
+        "RGB_mean": 100.97101394675926,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc635hai/16x/scene1",
+        "frame": 40,
+        "role": "fused",
+        "RGB_mean": 100.88060596064815,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc635hai/16x/scene1",
+        "frame": 159,
+        "role": "orginal",
+        "RGB_mean": 101.29325480324074,
+        "pixel_equal": true,
+        "source_unchanged": true
+      },
+      {
+        "scene": "sc635hai/16x/scene1",
+        "frame": 159,
+        "role": "fused",
+        "RGB_mean": 101.50647887731482,
+        "pixel_equal": true,
+        "source_unchanged": true
+      }
+    ]
+  },
+  "fresh_exposure_fit": {
+    "scenes": [
+      {
+        "scene": "mis20s1/10x/scene1",
+        "exposure_multiplier": 1.0195640662068146,
+        "role_means": {
+          "orginal": 99.99507716049382,
+          "fused": 99.77144410686728
+        }
+      },
+      {
+        "scene": "mis20s1/1500x/scene1",
+        "exposure_multiplier": 10.254502031244929,
+        "role_means": {
+          "orginal": 99.7618353748714,
+          "fused": 99.74235170717593
+        }
+      }
+    ],
+    "reference_frames_per_scene": 2,
+    "total_PNG": 8,
+    "target": 100,
+    "tolerance": 0.5,
+    "orginal_all_within_tolerance": true,
+    "single_gain_shared_with_fused": true
+  },
+  "selftest": {
+    "status": "passed",
+    "CFA_checks": {
+      "RGGB": [
+        0.699861466884613,
+        0.40000781416893005,
+        0.10011639446020126
+      ],
+      "BGGR": [
+        0.699861466884613,
+        0.40000781416893005,
+        0.10011639446020126
+      ],
+      "GRBG": [
+        0.699861466884613,
+        0.40000781416893005,
+        0.10011639446020126
+      ],
+      "GBRG": [
+        0.699861466884613,
+        0.40000781416893005,
+        0.10011639446020126
+      ]
+    },
+    "matrix_neutral_luminance_preservation": true,
+    "synthetic_fit_within_0_5": true,
+    "CLI_from_other_cwd": true,
+    "fitted_config_reuse_exact_PNG": true,
+    "RAW_copy_SHA_equal": true,
+    "reject_existing_or_overlapping_output": true,
+    "reject_RAW_size_mismatch": true,
+    "source_unchanged": true
+  },
+  "source_files_unchanged": true,
+  "scope": "Real reproduction sampled first/last selected frame of every scene; not a re-render of all 4080 PNGs. New fit checked two-frame low/high ISO cases plus synthetic selftest. No weights or remote files accessed.",
+  "input_inventory_validation": {
+    "scenes": 17,
+    "RAW_files": 4080,
+    "all_exist_and_correct_size": true
+  },
+  "additional_runtime_selftest": {
+    "python": "3.13",
+    "numpy": "2.2.6",
+    "opencv": "4.12.0",
+    "status": "passed",
+    "scope": "synthetic selftest only, no full real-data equality claim on this runtime"
+  }
+}

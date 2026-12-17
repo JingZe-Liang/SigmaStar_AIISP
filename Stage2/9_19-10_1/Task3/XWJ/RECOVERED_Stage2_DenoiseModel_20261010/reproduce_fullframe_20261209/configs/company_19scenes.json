@@ -1,0 +1,910 @@
+{
+  "schema": "company_fullframe_reproduction_v1",
+  "algorithm_id": "company_fullframe_phase4_v1",
+  "checkpoint": {
+    "sha256": "7167824da763d5f48bdceb22afaf39c67c0c44c5bbeee83bf1d34411c3a445b6",
+    "state": "ema",
+    "arm": "B_motion_balanced",
+    "additional_training_steps": 500,
+    "state_sha256": "c099ef8f4439b6261e54a11f3400796b5e1ad0bf7d5dac45cccf55be18b89513",
+    "state_sha_definition": "sorted name + numpy dtype/shape representation + bytes"
+  },
+  "reference_frame_start": 40,
+  "reference_frame_count": 100,
+  "temporal": {
+    "window": 8,
+    "stride": 4,
+    "source_step": 1,
+    "weights": [
+      1,
+      2,
+      3,
+      4,
+      4,
+      3,
+      2,
+      1
+    ]
+  },
+  "isp": {
+    "pipeline": "matrix65_fine_mean100_v1",
+    "reference_fit_target_mean": 100.0,
+    "reference_fit_tolerance": 0.5,
+    "fit_from_input_only": true,
+    "same_scene_gain_for_input_and_denoised": true
+  },
+  "scenes": [
+    {
+      "id": "04__mis20s1__darkroom__iso_064588__capture",
+      "relative_scene": "04/mis20s1__darkroom__iso_064588__capture",
+      "output_name": "mis20s1__darkroom__iso_064588__capture",
+      "sensor": "MIS20S1",
+      "iso": 64588,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 131072,
+        "IspG": 5167,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 1920,
+      "height": 1080,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        256.375,
+        258.875,
+        258.75,
+        256.875
+      ],
+      "isp_spec": {
+        "width": 1920,
+        "height": 1080,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 252.0,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          2.0703125,
+          1.0,
+          1.91015625
+        ],
+        "wb_basis": "source filename metadata",
+        "fixed_scale": 3.810878782739321
+      },
+      "source_relative_path": "04_Sigmastar_7_30/shdarkroom/645x/raw_stream_1920x1080_16bit@RG_[Shutter=79999,SenserG=131072,IspG=5167,R=2120,G=1024,B=1956].raw",
+      "source_size_bytes": 829440000,
+      "execution_engine": "reference_offload"
+    },
+    {
+      "id": "04__mis20s1__darkroom__iso_012800__capture",
+      "relative_scene": "04/mis20s1__darkroom__iso_012800__capture",
+      "output_name": "mis20s1__darkroom__iso_012800__capture",
+      "sensor": "MIS20S1",
+      "iso": 12800,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 131072,
+        "IspG": 1024,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 1920,
+      "height": 1080,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        262.75,
+        269.875,
+        269.625,
+        263.625
+      ],
+      "isp_spec": {
+        "width": 1920,
+        "height": 1080,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 252.0,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          2.1083984375,
+          1.0,
+          1.8056640625
+        ],
+        "wb_basis": "source filename metadata",
+        "fixed_scale": 0.4673831301851085
+      },
+      "source_relative_path": "04_Sigmastar_7_30/shdarkroom/128x/raw_stream_1920x1080_16bit@RG_[Shutter=54992,SenserG=131072,IspG=1024,R=2159,G=1024,B=1849].raw",
+      "source_size_bytes": 829440000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "04__mis20s1__park_dusk__iso_014038__capture",
+      "relative_scene": "04/mis20s1__park_dusk__iso_014038__capture",
+      "output_name": "mis20s1__park_dusk__iso_014038__capture",
+      "sensor": "MIS20S1",
+      "iso": 14038,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 131072,
+        "IspG": 1123,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 1920,
+      "height": 1080,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        270.25,
+        287.0,
+        286.75,
+        270.0
+      ],
+      "isp_spec": {
+        "width": 1920,
+        "height": 1080,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 252.0,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.8515625,
+          1.0,
+          2.1689453125
+        ],
+        "wb_basis": "source filename metadata",
+        "fixed_scale": 0.9
+      },
+      "source_relative_path": "04_Sigmastar_7_30/mis20s1_outdoor/128x/raw_stream_1920x1080_16bit@RG_[Shutter=79999,SenserG=131072,IspG=1123,R=1896,G=1024,B=2221].raw",
+      "source_size_bytes": 829440000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "04__mis20s1__darkroom__iso_031300__capture",
+      "relative_scene": "04/mis20s1__darkroom__iso_031300__capture",
+      "output_name": "mis20s1__darkroom__iso_031300__capture",
+      "sensor": "MIS20S1",
+      "iso": 31300,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 131072,
+        "IspG": 2504,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 1920,
+      "height": 1080,
+      "frames": 300,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        257.5,
+        260.375,
+        260.125,
+        257.875
+      ],
+      "isp_spec": {
+        "width": 1920,
+        "height": 1080,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 252.0,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          2.0166015625,
+          1.0,
+          1.9736328125
+        ],
+        "wb_basis": "source filename metadata",
+        "fixed_scale": 1.0896049220040454
+      },
+      "source_relative_path": "04_Sigmastar_7_30/shdarkroom/313x/raw_stream_1920x1080_16bit@RG_[Shutter=79999,SenserG=131072,IspG=2504,R=2065,G=1024,B=2021].raw",
+      "source_size_bytes": 1244160000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "04__mis20s1__park_dusk__iso_049463__capture",
+      "relative_scene": "04/mis20s1__park_dusk__iso_049463__capture",
+      "output_name": "mis20s1__park_dusk__iso_049463__capture",
+      "sensor": "MIS20S1",
+      "iso": 49463,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 131072,
+        "IspG": 3957,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 1920,
+      "height": 1080,
+      "frames": 198,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        256.625,
+        260.375,
+        260.125,
+        255.75
+      ],
+      "isp_spec": {
+        "width": 1920,
+        "height": 1080,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 252.0,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.7939453125,
+          1.0,
+          2.2294921875
+        ],
+        "wb_basis": "source filename metadata",
+        "fixed_scale": 1.9515041948405671
+      },
+      "source_relative_path": "04_Sigmastar_7_30/mis20s1_outdoor/512x/raw_stream_1920x1080_16bit@RG_[Shutter=79999,SenserG=131072,IspG=3957,R=1837,G=1024,B=2283].raw",
+      "source_size_bytes": 821145600,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "04__mis20s1__darkroom__iso_063188__capture",
+      "relative_scene": "04/mis20s1__darkroom__iso_063188__capture",
+      "output_name": "mis20s1__darkroom__iso_063188__capture",
+      "sensor": "MIS20S1",
+      "iso": 63188,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 131072,
+        "IspG": 5055,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 1920,
+      "height": 1080,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        256.5,
+        259.625,
+        259.375,
+        256.875
+      ],
+      "isp_spec": {
+        "width": 1920,
+        "height": 1080,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 252.0,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          2.044921875,
+          1.0,
+          1.921875
+        ],
+        "wb_basis": "source filename metadata",
+        "fixed_scale": 3.486920642303052
+      },
+      "source_relative_path": "04_Sigmastar_7_30/shdarkroom/632x/raw_stream_1920x1080_16bit@RG_[Shutter=79999,SenserG=131072,IspG=5055,R=2094,G=1024,B=1968].raw",
+      "source_size_bytes": 829440000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "04__mis20s1__darkroom__iso_095700__capture",
+      "relative_scene": "04/mis20s1__darkroom__iso_095700__capture",
+      "output_name": "mis20s1__darkroom__iso_095700__capture",
+      "sensor": "MIS20S1",
+      "iso": 95700,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 131072,
+        "IspG": 7656,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 1920,
+      "height": 1080,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        254.75,
+        257.125,
+        256.875,
+        255.125
+      ],
+      "isp_spec": {
+        "width": 1920,
+        "height": 1080,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 252.0,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.833984375,
+          1.0,
+          2.166015625
+        ],
+        "wb_basis": "source filename metadata",
+        "fixed_scale": 6.345506495536775
+      },
+      "source_relative_path": "04_Sigmastar_7_30/shdarkroom/1000x/raw_stream_1920x1080_16bit@RG_[Shutter=79999,SenserG=131072,IspG=7656,R=1878,G=1024,B=2218].raw",
+      "source_size_bytes": 829440000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "04__mis20s1__park_dusk__iso_102400__capture",
+      "relative_scene": "04/mis20s1__park_dusk__iso_102400__capture",
+      "output_name": "mis20s1__park_dusk__iso_102400__capture",
+      "sensor": "MIS20S1",
+      "iso": 102400,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 131072,
+        "IspG": 8192,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 1920,
+      "height": 1080,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        254.25,
+        256.625,
+        256.375,
+        253.75
+      ],
+      "isp_spec": {
+        "width": 1920,
+        "height": 1080,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 252.0,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.7861328125,
+          1.0,
+          2.2939453125
+        ],
+        "wb_basis": "source filename metadata",
+        "fixed_scale": 1.8951752744393546
+      },
+      "source_relative_path": "04_Sigmastar_7_30/mis20s1_outdoor/1000x/raw_stream_1920x1080_16bit@RG_[Shutter=79999,SenserG=131072,IspG=8192,R=1829,G=1024,B=2349].raw",
+      "source_size_bytes": 829440000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "04__mis20s1__park_dusk__iso_130688__capture",
+      "relative_scene": "04/mis20s1__park_dusk__iso_130688__capture",
+      "output_name": "mis20s1__park_dusk__iso_130688__capture",
+      "sensor": "MIS20S1",
+      "iso": 130688,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 131072,
+        "IspG": 10455,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 1920,
+      "height": 1080,
+      "frames": 195,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        253.0,
+        254.625,
+        254.5,
+        252.625
+      ],
+      "isp_spec": {
+        "width": 1920,
+        "height": 1080,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 252.0,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.6396484375,
+          1.0,
+          2.4150390625
+        ],
+        "wb_basis": "source filename metadata",
+        "fixed_scale": 1.8618722467489974
+      },
+      "source_relative_path": "04_Sigmastar_7_30/mis20s1_outdoor/1500x/raw_stream_1920x1080_16bit@RG_[Shutter=79999,SenserG=131072,IspG=10455,R=1679,G=1024,B=2473].raw",
+      "source_size_bytes": 808704000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "05__sc465sl__supermarket__iso_024985__capture",
+      "relative_scene": "05/sc465sl__supermarket__iso_024985__capture",
+      "output_name": "sc465sl__supermarket__iso_024985__capture",
+      "sensor": "SC465SL",
+      "iso": 24985,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 109572,
+        "IspG": 2391,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 2560,
+      "height": 1440,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        258.375,
+        263.625,
+        263.4375,
+        257.25
+      ],
+      "isp_spec": {
+        "width": 2560,
+        "height": 1440,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 260.671875,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.8994140625,
+          1.0,
+          2.3759765625
+        ],
+        "wb_basis": "exact source RAW filename R/G/B ratios",
+        "fixed_scale": 1.0
+      },
+      "source_relative_path": "05_2DNR3DNR/465_sh_normal/shutter_83315/sensorG__ispG_2391_WB_1945_1024_2433/raw_stream_2560x1440_16bit@RG_[Shutter=83315,SenserG=109572,IspG=2391,R=1945,G=1024,B=2433].raw",
+      "source_size_bytes": 1474560000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "02__sc465sl__darkroom18__iso_025600__capture",
+      "relative_scene": "02/sc465sl__darkroom18__iso_025600__capture",
+      "output_name": "sc465sl__darkroom18__iso_025600__capture",
+      "sensor": "SC465SL",
+      "iso": 25600,
+      "iso_basis": {
+        "kind": "equivalent_Nx_label_naming",
+        "formula": "100 * original_Nx_label",
+        "N": 256,
+        "assumed_base_ISO": 100,
+        "reason": "No reliable matching digital gain; preserve prior approved Nx-based naming."
+      },
+      "width": 2560,
+      "height": 1440,
+      "frames": 300,
+      "bit_shift": 0,
+      "cfa": "RGGB",
+      "model_black": [
+        254.8125,
+        258.0,
+        258.0,
+        254.25
+      ],
+      "isp_spec": {
+        "width": 2560,
+        "height": 1440,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 0,
+          "black": 252.0,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.9103421184898186,
+          1.0,
+          2.232460135361059
+        ],
+        "wb_basis": "full estimated compensation; same gains previously approved for sc465sl",
+        "fixed_scale": 0.9
+      },
+      "source_relative_path": "02_SC465SL_darkroom18/256x/raw_stream_sc465sl_2560x1440_AG109568_darkroom18_256x.raw",
+      "source_size_bytes": 2211840000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "05__sc465sl__supermarket__iso_037201__capture",
+      "relative_scene": "05/sc465sl__supermarket__iso_037201__capture",
+      "output_name": "sc465sl__supermarket__iso_037201__capture",
+      "sensor": "SC465SL",
+      "iso": 37201,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 109572,
+        "IspG": 3560,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 2560,
+      "height": 1440,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        257.1875,
+        261.6875,
+        261.5625,
+        256.25
+      ],
+      "isp_spec": {
+        "width": 2560,
+        "height": 1440,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 259.171875,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.9296875,
+          1.0,
+          2.3095703125
+        ],
+        "wb_basis": "exact source RAW filename R/G/B ratios",
+        "fixed_scale": 1.0
+      },
+      "source_relative_path": "05_2DNR3DNR/465_sh_normal/shutter_83315/sensorG__ispG_3560_WB_1976_1024_2365/raw_stream_2560x1440_16bit@RG_[Shutter=83315,SenserG=109572,IspG=3560,R=1976,G=1024,B=2365].raw",
+      "source_size_bytes": 1474560000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "05__sc465sl__difficult_pattern__iso_049291__capture",
+      "relative_scene": "05/sc465sl__difficult_pattern__iso_049291__capture",
+      "output_name": "sc465sl__difficult_pattern__iso_049291__capture",
+      "sensor": "SC465SL",
+      "iso": 49291,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 109572,
+        "IspG": 4717,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 2560,
+      "height": 1440,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        254.4375,
+        257.5625,
+        257.5625,
+        253.875
+      ],
+      "isp_spec": {
+        "width": 2560,
+        "height": 1440,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 255.859375,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.884765625,
+          1.0,
+          2.3251953125
+        ],
+        "wb_basis": "exact source RAW filename R/G/B ratios",
+        "fixed_scale": 1.0
+      },
+      "source_relative_path": "05_2DNR3DNR/465_difficultpattern/shutter_83315/sensorG__ispG_4717_WB_1930_1024_2381/raw_stream_2560x1440_16bit@RG_[Shutter=83315,SenserG=109572,IspG=4717,R=1930,G=1024,B=2381].raw",
+      "source_size_bytes": 1474560000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "05__sc465sl__supermarket__iso_052488__capture",
+      "relative_scene": "05/sc465sl__supermarket__iso_052488__capture",
+      "output_name": "sc465sl__supermarket__iso_052488__capture",
+      "sensor": "SC465SL",
+      "iso": 52488,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 109572,
+        "IspG": 5023,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 2560,
+      "height": 1440,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        255.5625,
+        258.5625,
+        258.5625,
+        254.8125
+      ],
+      "isp_spec": {
+        "width": 2560,
+        "height": 1440,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 256.875,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.9033203125,
+          1.0,
+          2.15625
+        ],
+        "wb_basis": "exact source RAW filename R/G/B ratios",
+        "fixed_scale": 1.0
+      },
+      "source_relative_path": "05_2DNR3DNR/465_sh_normal/shutter_83315/sensorG__ispG_5023_WB_1949_1024_2208/raw_stream_2560x1440_16bit@RG_[Shutter=83315,SenserG=109572,IspG=5023,R=1949,G=1024,B=2208].raw",
+      "source_size_bytes": 1474560000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "05__sc465sl__supermarket__iso_066595__capture",
+      "relative_scene": "05/sc465sl__supermarket__iso_066595__capture",
+      "output_name": "sc465sl__supermarket__iso_066595__capture",
+      "sensor": "SC465SL",
+      "iso": 66595,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 109572,
+        "IspG": 6373,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 2560,
+      "height": 1440,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        254.875,
+        257.6875,
+        257.5625,
+        254.0625
+      ],
+      "isp_spec": {
+        "width": 2560,
+        "height": 1440,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 256.046875,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.9033203125,
+          1.0,
+          2.15625
+        ],
+        "wb_basis": "exact source RAW filename R/G/B ratios",
+        "fixed_scale": 1.0
+      },
+      "source_relative_path": "05_2DNR3DNR/465_sh_normal/shutter_83315/sensorG__ispG_6373_WB_1949_1024_2208/raw_stream_2560x1440_16bit@RG_[Shutter=83315,SenserG=109572,IspG=6373,R=1949,G=1024,B=2208].raw",
+      "source_size_bytes": 1474560000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "05__sc465sl__difficult_pattern__iso_092792__capture",
+      "relative_scene": "05/sc465sl__difficult_pattern__iso_092792__capture",
+      "output_name": "sc465sl__difficult_pattern__iso_092792__capture",
+      "sensor": "SC465SL",
+      "iso": 92792,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 109572,
+        "IspG": 8880,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 2560,
+      "height": 1440,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        252.25,
+        254.0625,
+        254.0625,
+        251.8125
+      ],
+      "isp_spec": {
+        "width": 2560,
+        "height": 1440,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 253.046875,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.916015625,
+          1.0,
+          2.12109375
+        ],
+        "wb_basis": "exact source RAW filename R/G/B ratios",
+        "fixed_scale": 1.0
+      },
+      "source_relative_path": "05_2DNR3DNR/465_difficultpattern/shutter_83315/sensorG__ispG_8880_WB_1962_1024_2172/raw_stream_2560x1440_16bit@RG_[Shutter=83315,SenserG=109572,IspG=8880,R=1962,G=1024,B=2172].raw",
+      "source_size_bytes": 1474560000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "05__sc465sl__supermarket__iso_102385__capture",
+      "relative_scene": "05/sc465sl__supermarket__iso_102385__capture",
+      "output_name": "sc465sl__supermarket__iso_102385__capture",
+      "sensor": "SC465SL",
+      "iso": 102385,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 109572,
+        "IspG": 9798,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 2560,
+      "height": 1440,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        252.8125,
+        254.65625,
+        254.625,
+        252.25
+      ],
+      "isp_spec": {
+        "width": 2560,
+        "height": 1440,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 253.5859375,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.923828125,
+          1.0,
+          2.0927734375
+        ],
+        "wb_basis": "exact source RAW filename R/G/B ratios",
+        "fixed_scale": 1.0
+      },
+      "source_relative_path": "05_2DNR3DNR/465_sh_normal/shutter_83315/sensorG__ispG_9798_WB_1970_1024_2143/raw_stream_2560x1440_16bit@RG_[Shutter=83315,SenserG=109572,IspG=9798,R=1970,G=1024,B=2143].raw",
+      "source_size_bytes": 1474560000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "02__sc465sl__darkroom18__iso_200000__capture",
+      "relative_scene": "02/sc465sl__darkroom18__iso_200000__capture",
+      "output_name": "sc465sl__darkroom18__iso_200000__capture",
+      "sensor": "SC465SL",
+      "iso": 200000,
+      "iso_basis": {
+        "kind": "equivalent_Nx_label_naming",
+        "formula": "100 * original_Nx_label",
+        "N": 2000,
+        "assumed_base_ISO": 100,
+        "reason": "No reliable matching digital gain; preserve prior approved Nx-based naming."
+      },
+      "width": 2560,
+      "height": 1440,
+      "frames": 300,
+      "bit_shift": 0,
+      "cfa": "RGGB",
+      "model_black": [
+        251.1875,
+        252.4375,
+        252.4375,
+        250.9375
+      ],
+      "isp_spec": {
+        "width": 2560,
+        "height": 1440,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 0,
+          "black": 252.0,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.9832045963806864,
+          1.0,
+          2.166636481052328
+        ],
+        "wb_basis": "full estimated compensation; same gains previously approved for sc465sl",
+        "fixed_scale": 2.5874999518040576
+      },
+      "source_relative_path": "02_SC465SL_darkroom18/2000x/raw_stream_sc465sl_2560x1440_AG109568_darkroom18_2000x.raw",
+      "source_size_bytes": 2211840000,
+      "execution_engine": "resident_v3"
+    },
+    {
+      "id": "05__sc465sl__supermarket__iso_204791__capture",
+      "relative_scene": "05/sc465sl__supermarket__iso_204791__capture",
+      "output_name": "sc465sl__supermarket__iso_204791__capture",
+      "sensor": "SC465SL",
+      "iso": 204791,
+      "iso_basis": {
+        "kind": "equivalent_gain_naming",
+        "formula": "round_half_up(100 * SenserG * IspG / 1024^2)",
+        "SenserG": 109572,
+        "IspG": 19598,
+        "assumed_base_ISO": 100,
+        "encoding_unity": 1024
+      },
+      "width": 2560,
+      "height": 1440,
+      "frames": 200,
+      "bit_shift": 4,
+      "cfa": "RGGB",
+      "model_black": [
+        250.9375,
+        252.25,
+        252.1875,
+        250.625
+      ],
+      "isp_spec": {
+        "width": 2560,
+        "height": 1440,
+        "cfa": "RGGB",
+        "raw": {
+          "shift": 4,
+          "black": 251.5,
+          "white": 4095.0
+        },
+        "wb_gains_rgb": [
+          1.9560546875,
+          1.0,
+          1.91796875
+        ],
+        "wb_basis": "exact source RAW filename R/G/B ratios",
+        "fixed_scale": 1.0
+      },
+      "source_relative_path": "05_2DNR3DNR/465_sh_normal/shutter_83315/sensorG__ispG_19598_WB_2003_1024_1964/raw_stream_2560x1440_16bit@RG_[Shutter=83315,SenserG=109572,IspG=19598,R=2003,G=1024,B=1964].raw",
+      "source_size_bytes": 1474560000,
+      "execution_engine": "resident_v3"
+    }
+  ]
+}

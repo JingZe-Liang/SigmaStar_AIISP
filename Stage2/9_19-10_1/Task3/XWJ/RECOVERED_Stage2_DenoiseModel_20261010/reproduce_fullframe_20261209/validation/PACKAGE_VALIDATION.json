@@ -1,0 +1,31 @@
+{
+  "schema": "fullframe_reproduction_package_validation_v1",
+  "status": "passed",
+  "verified_at": "2026-12-17T19:31:18.352649+08:00",
+  "cpu_tests": {
+    "model_runtime": 9,
+    "pipeline_cli": 34,
+    "total": 43,
+    "pipeline_seconds": 2.453,
+    "model_runtime_report": "../MODEL_RUNTIME_VALIDATION.json"
+  },
+  "source_checks": {
+    "scene_parameters_match_frozen_plan": 19,
+    "relocated_source_paths_match_frozen_plan": true,
+    "original_ISP_files_match_frozen_sha256": 12,
+    "staged_model_runtime_and_ISP_files_byte_exact": 25,
+    "company_data_or_weight_binaries_committed": false
+  },
+  "isp_selftest": {
+    "status": "passed",
+    "scope": "synthetic CFA, tone, exposure fit, CLI, exact PNG reuse and RAW copy checks"
+  },
+  "relocation_report": "relocation_check.json",
+  "real_complete_window": "mis20s1_full_window_v3.json",
+  "real_two_frame_delivery": "two_frames_raw_rgb.json",
+  "limitations": [
+    "New GPU regression covers one MIS20S1 clip and two complete output frames, not all19scenes.",
+    "Resident_v3 was compared with the historical resident_v3 reference, not asserted bit-exact to reference_offload.",
+    "This is source portability and numerical/output validation, not a new image-quality or ghosting-improvement experiment."
+  ]
+}

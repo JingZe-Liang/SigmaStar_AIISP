@@ -1,0 +1,66 @@
+{
+  "schema": "original_isp_export_v1",
+  "pipeline": "matrix65_fine_mean100_v1",
+  "files": [
+    {
+      "file": "isp/NOTICE.txt",
+      "sha256": "5b56c9b1ba87d335fcf3c314d18ecc63f52e7faa02d6badb36734cc4f5bd05aa",
+      "byte_identical_to_used_package": true
+    },
+    {
+      "file": "isp/PROVENANCE.json",
+      "sha256": "20cca91e6a786d7e70f9a45e054eeb24c1897420b7cdde45be83b0d7c296bce0",
+      "byte_identical_to_used_package": true
+    },
+    {
+      "file": "isp/README_zh.md",
+      "sha256": "90a74c200f5de179e79da8c523398430831786a97a20a515fe29466464d2a047",
+      "byte_identical_to_used_package": true
+    },
+    {
+      "file": "isp/SHA256SUMS.json",
+      "sha256": "095d58720e2ed28447c78c391974ae7ceee4bfe765620107fc4be8d95d042e83",
+      "byte_identical_to_used_package": true
+    },
+    {
+      "file": "isp/VALIDATION.json",
+      "sha256": "03dcc5028e1ca5d14fe81bc3abd07f02adcedf6867f6c0e0bc1452116c772f78",
+      "byte_identical_to_used_package": true
+    },
+    {
+      "file": "isp/configs/delivered_17scenes.json",
+      "sha256": "dc1b145b4a743d8a16c214c9f83d60b97b9bea57480376ce199df93965b7606a",
+      "byte_identical_to_used_package": true
+    },
+    {
+      "file": "isp/configs/new_scene_template.json",
+      "sha256": "4b85a62bd4839a7ab7a3fa5c89afe34caf70f32a6d829991bde4bfc2a879a15e",
+      "byte_identical_to_used_package": true
+    },
+    {
+      "file": "isp/isp_cli.py",
+      "sha256": "552dea0791f4a265123d475fca9086ac9b9531d6b982858d688470fe9d1c9385",
+      "byte_identical_to_used_package": true
+    },
+    {
+      "file": "isp/isp_core.py",
+      "sha256": "34c137db5bdeb4b5719a51a8d7dd94ac3f8757dbca19f1144d1bbc68eacc3470",
+      "byte_identical_to_used_package": true
+    },
+    {
+      "file": "isp/requirements-reproduce.txt",
+      "sha256": "f92b0a1062542bb78b827e6306d00aa8983824f9ca8190aa805bdfdce80255f6",
+      "byte_identical_to_used_package": true
+    },
+    {
+      "file": "isp/requirements.txt",
+      "sha256": "046d50c036a8457655d1c4b67c443ab0846acfa45f1275b67463195341a827cb",
+      "byte_identical_to_used_package": true
+    },
+    {
+      "file": "isp/selftest.py",
+      "sha256": "74794e9b8da399c043cd510df0d4ade6a4fc0b2957b59d1288e891eaae1d8d97",
+      "byte_identical_to_used_package": true
+    }
+  ]
+}

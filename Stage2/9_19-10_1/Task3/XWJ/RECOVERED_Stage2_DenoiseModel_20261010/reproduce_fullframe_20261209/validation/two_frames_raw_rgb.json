@@ -1,0 +1,120 @@
+{
+  "status": "passed",
+  "scene_id": "04__mis20s1__darkroom__iso_064588__capture",
+  "source_frame_indices": [
+    40,
+    41
+  ],
+  "media_file_count": 8,
+  "native_raw_wh": [
+    1920,
+    1080
+  ],
+  "engine": "resident_v3",
+  "exposure_reference_frames": [
+    40,
+    139
+  ],
+  "exposure_reference_count": 100,
+  "fitted_gain": 1.4512159337993358,
+  "reference_input_rgb8_mean": 100.4233150623714,
+  "environment": {
+    "python": "3.12.13",
+    "torch": "2.5.1+cu124",
+    "torchvision": "0.20.1+cu124",
+    "numpy": "2.0.0",
+    "opencv": "4.13.0",
+    "cuda_build": "12.4",
+    "cudnn": 90100,
+    "gpu_name": "NVIDIA GeForce RTX 4090",
+    "gpu_compute_capability": [
+      8,
+      9
+    ],
+    "gpu_total_memory_bytes": 25282281472
+  },
+  "source_code_sha256": "ed42047e056f2c6b0489c6da194695f4e01f6589e2718e3b20b8f8c7e8701241",
+  "media_sha256_unchanged_after_resume_checks_patch": true,
+  "checks": [
+    {
+      "frame": 40,
+      "role": "input",
+      "raw_matches_original_production_export": true,
+      "png_pixels_equal_original_isp_render_of_saved_raw": true
+    },
+    {
+      "frame": 40,
+      "role": "denoised",
+      "raw_matches_original_production_export": true,
+      "png_pixels_equal_original_isp_render_of_saved_raw": true
+    },
+    {
+      "frame": 41,
+      "role": "input",
+      "raw_matches_original_production_export": true,
+      "png_pixels_equal_original_isp_render_of_saved_raw": true
+    },
+    {
+      "frame": 41,
+      "role": "denoised",
+      "raw_matches_original_production_export": true,
+      "png_pixels_equal_original_isp_render_of_saved_raw": true
+    }
+  ],
+  "files": {
+    "RAW/input/mis20s1__darkroom__iso_064588__capture__frame_000040__input.raw": {
+      "size_bytes": 4147200,
+      "sha256": "f038738d37d09452bc4ccc8f445a8088870c4dfe89a9c4ca5d7eb8a32659148e",
+      "source_frame_index": 40,
+      "role": "input"
+    },
+    "RGB/input/mis20s1__darkroom__iso_064588__capture__frame_000040__input.png": {
+      "size_bytes": 5013871,
+      "sha256": "f082dfbc6e03bcb570d70a9118906bfad841626cd67bfc9ac99cf2ec97bf8c86",
+      "source_frame_index": 40,
+      "role": "input"
+    },
+    "RAW/denoised/mis20s1__darkroom__iso_064588__capture__frame_000040__denoised.raw": {
+      "size_bytes": 4147200,
+      "sha256": "afb3ed19d962c91fcc0e6ee1317133985da31c2b37f94a475493e764db3a3958",
+      "source_frame_index": 40,
+      "role": "denoised"
+    },
+    "RGB/denoised/mis20s1__darkroom__iso_064588__capture__frame_000040__denoised.png": {
+      "size_bytes": 2437403,
+      "sha256": "0d32fdd8d3bd21990ff295b003391cd91c127836479f9dda01d385315c21cee9",
+      "source_frame_index": 40,
+      "role": "denoised"
+    },
+    "RAW/input/mis20s1__darkroom__iso_064588__capture__frame_000041__input.raw": {
+      "size_bytes": 4147200,
+      "sha256": "0a4a22e09d80eb344610ab292f2365b88ba63062f60af30b08dafd0cbde68c73",
+      "source_frame_index": 41,
+      "role": "input"
+    },
+    "RGB/input/mis20s1__darkroom__iso_064588__capture__frame_000041__input.png": {
+      "size_bytes": 5014603,
+      "sha256": "75eaa96ccce872a3c9ecdf6d608dd0d5ffe1084c8e9a00858965a2a5bae5e000",
+      "source_frame_index": 41,
+      "role": "input"
+    },
+    "RAW/denoised/mis20s1__darkroom__iso_064588__capture__frame_000041__denoised.raw": {
+      "size_bytes": 4147200,
+      "sha256": "ee476918962b174557e5822391de27c7f19c83b669deee95cf9b4b722fd18385",
+      "source_frame_index": 41,
+      "role": "denoised"
+    },
+    "RGB/denoised/mis20s1__darkroom__iso_064588__capture__frame_000041__denoised.png": {
+      "size_bytes": 2428868,
+      "sha256": "751e7e808ec7f7f264be950302fadc708c66f3b3b77e8627bd3025699e3341a4",
+      "source_frame_index": 41,
+      "role": "denoised"
+    }
+  },
+  "resume": {
+    "completed_scene_verified": true,
+    "model_forward_repeated": false,
+    "all_8_media_mtimes_unchanged": true,
+    "all_8_media_sha256_unchanged": true
+  }
+}
